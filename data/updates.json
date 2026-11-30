@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T06:02:08.708Z",
+  "fetchedAt": "2026-11-30T06:43:22.218Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -10,6 +10,12 @@
       "handle": "@mieruca-channel",
       "feedUrl": "",
       "items": [
+        {
+          "title": "Googleが12月コア アップデートを事前予告。12月後半〜年またぎで大きく動く可能性｜SEO Weekly Update",
+          "link": "https://www.youtube.com/watch?v=TLahfcknAL4",
+          "date": "2026-11-29T22:30:30.000Z",
+          "summary": ""
+        },
         {
           "title": "GA4・ヒートマップをAIで分析｜サイトの改善点はどこまで見つかる？",
           "link": "https://www.youtube.com/watch?v=SaD8FqUOCdM",
@@ -32,12 +38,6 @@
           "title": "【2026年11月】Googleコアアップデート開始｜展開中にやるべきこと・やらないこと｜SEO Weekly Update",
           "link": "https://www.youtube.com/watch?v=Nu1HqbjVI9w",
           "date": "2026-11-15T22:30:13.000Z",
-          "summary": ""
-        },
-        {
-          "title": "【AIO対策】BtoBサービスページの作り方｜問い合わせ前に買い手が知りたいこと",
-          "link": "https://www.youtube.com/watch?v=GBSCOMPbmGI",
-          "date": "2026-11-10T23:00:26.000Z",
           "summary": ""
         }
       ],
@@ -152,8 +152,39 @@
       "category": "SEO・キーワード調査",
       "sourceType": "tool",
       "feedUrl": "https://rakkokeyword.com/techo/feed/",
-      "items": [],
-      "error": "Status code 415"
+      "items": [
+        {
+          "title": "楽天SEO対策とは？検索される商品名と上位表示のコツを解説",
+          "link": "https://rakkokeyword.com/techo/rakuten-seo-ranking-tips/",
+          "date": "Thu, 26 Nov 2026 00:34:29 +0000",
+          "summary": "楽天SEO対策とは、楽天市場内の検索（楽天サーチ）で自社商品を上位に表示させるための施策です。 土台になるのは、購入者が実際に検索している語を調べ、その語を商品名と商品ページに正しく入れることです。 難しい分析や大きな予 ..."
+        },
+        {
+          "title": "Xでフォロワーを増やすには？伸びるアカウントの運用のコツ",
+          "link": "https://rakkokeyword.com/techo/how-to-increase-x-followers/",
+          "date": "Mon, 16 Nov 2026 00:34:18 +0000",
+          "summary": "Xのフォロワーは、投稿の回数よりも「誰に向けて、何を、どう届けるか」を整えると増え始めます。 必要なのは特別な裏技ではなく、アルゴリズムの仕組みに沿った土台作り・発信テーマ選び・交流の3つです。 この記事では、企業や個人 ..."
+        },
+        {
+          "title": "Threadsの伸ばし方は？フォロワーを増やす投稿のコツを解説",
+          "link": "https://rakkokeyword.com/techo/threads-follower-growth-tips/",
+          "date": "Mon, 16 Nov 2026 00:11:31 +0000",
+          "summary": "Threadsは、フォロワーが0人でも「おすすめ」フィードを通じて投稿が届くSNSです。 伸ばすために必要なのは、特別なテクニックよりも「会話が生まれる投稿」と「読まれる話題選び」の2つです。 この記事を読めば、フォロワ ..."
+        },
+        {
+          "title": "レビュー記事の書き方は？売れる訴求と検索されるキーワード",
+          "link": "https://rakkokeyword.com/techo/how-to-write-review-articles-selling-keywords/",
+          "date": "Tue, 10 Nov 2026 07:08:10 +0000",
+          "summary": "レビュー記事は、決まった「型」に沿って書き、読者が実際に検索している言葉を見出しに入れるだけで、成約に近づきます。 センスや文章力よりも、構成と言葉選びで差がつく記事です。 この記事では、アフィリエイトで商品を紹介したい ..."
+        },
+        {
+          "title": "比較記事の書き方は？読者が選べる構成と商品選定のコツ",
+          "link": "https://rakkokeyword.com/techo/how-to-write-comparison-articles/",
+          "date": "Tue, 10 Nov 2026 06:13:29 +0000",
+          "summary": "比較記事は、「読者が選べる構成」と「比較する商品の選び方」の2つを押さえれば、スペックの羅列から抜け出せます。 構成には型があり、商品選びもキーワードから逆算すれば迷いません。 この記事では、アフィリエイトで比較記事を書 ..."
+        }
+      ],
+      "error": null
     },
     {
       "tool": "Claude / Claude Code",
@@ -172,14 +203,14 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "Geminiがゴールデンステートの組織とファンを変革する方法。",
+          "title": "Geminiがゴールデンステートの組織とファンにとってのゲームを変えている方法。",
           "titleOrig": "How Gemini is changing the game for Golden State's organization and fans.",
           "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
           "date": "Tue, 24 Nov 2026 16:00:00 +0000",
           "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
         },
         {
-          "title": "あなただけの、よりパーソナライズされたGoogle検索",
+          "title": "あなただけの、よりカスタマイズされたGoogle検索",
           "titleOrig": "A more tailored Google Search that’s uniquely yours",
           "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
           "date": "Mon, 23 Nov 2026 17:00:00 +0000",
@@ -200,7 +231,7 @@
           "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode."
         },
         {
-          "title": "Geminiアプリが、メモリ容量の少ないAndroidデバイスでも利用できるようになりました。",
+          "title": "Geminiアプリが、メモリ容量の少ないAndroid端末でも利用できるようになりました。",
           "titleOrig": "The Gemini app is now available on lower-memory Android devices.",
           "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
           "date": "Wed, 18 Nov 2026 17:00:00 +0000",
@@ -366,14 +397,14 @@
           "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application moderniz"
         },
         {
-          "title": "これらは開発者が本当に欲しいギフトです",
+          "title": "これらは、開発者が実際に欲しいと思うギフトです。",
           "titleOrig": "These are the gifts developers will actually want",
           "link": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
           "date": "Tue, 24 Nov 2026 16:00:00 +0000",
           "summary": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will "
         },
         {
-          "title": "オープンソースの最大の魅力は、みんなで一緒に作り上げる点です。",
+          "title": "オープンソースの最大の利点は、みんなで一緒に作り上げることです。",
           "titleOrig": "The best things in open source are built together",
           "link": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
           "date": "Thu, 19 Nov 2026 16:00:00 +0000",
