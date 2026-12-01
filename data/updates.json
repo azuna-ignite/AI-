@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T06:43:22.218Z",
+  "fetchedAt": "2026-12-01T14:46:49.682Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -51,6 +51,12 @@
       "feedUrl": "https://ahrefs.com/blog/ja/feed/",
       "items": [
         {
+          "title": "日本の利用者は、どこで Ahrefs を知り、どう使い始めるのか。国際マーケティング責任者のエリックに聞く",
+          "link": "https://ahrefs.com/ja/blog/interview-erik-ahrefs-japan-2026/",
+          "date": "Tue, 01 Dec 2026 07:06:08 +0000",
+          "summary": "日本語に訳した製品ページを用意しても、初めて訪れた人が知りたい使い方にたどり着けるとは限りません。Ahrefs の国際マーケティング・製品ローカリゼーション責任者を務めるエリックが、日本の利用者との対話から見直したのは、訳文よりも、何をどの順番で伝えるかという点でした。 2026 年 11 月 26 日に開催した Ahrefs Mar­ket­ing Hub Tokyo, Win­ter 2026"
+        },
+        {
           "title": "ドメインレーティング（DR4）プレビュー｜Ahrefs のドメインパワー新モデルで何が変わる？サブドメイン別スコアと対象ドメイン約半減を解説",
           "link": "https://ahrefs.com/ja/blog/domain-rating-dr4/",
           "date": "Wed, 25 Nov 2026 02:27:57 +0000",
@@ -73,12 +79,6 @@
           "link": "https://ahrefs.com/ja/blog/mention-types-ai-visibility/",
           "date": "Fri, 13 Nov 2026 06:53:35 +0000",
           "summary": "GEO 対策で重視すべきメンションの種類を、1 万ブランド・2.6 億件の AI プロンプトで検証。Reddit は相関 0.75 で最強、ニュース記事は 0.67 と一般ページの 0.70 を下回る結果に。PR 施策の優先順位づけに役立つデータを紹介します。"
-        },
-        {
-          "title": "日本と世界で注目されているテック系スタートアップランキング（2026年11月時点）",
-          "link": "https://ahrefs.com/ja/blog/tech-startup-ranking/",
-          "date": "Mon, 09 Nov 2026 07:45:20 +0000",
-          "summary": "Ahrefs のデータをもとに、2015 年以降に設立された日本のテック系スタートアップ 約 90 社の指名検索数を比べ、伸びている 19 社をランキングにしました。世界のランキングとして、英語版の記事で紹介している海外のスタートアップ 25 社も載せています。 ランキングは毎月更新しています。 日本の Google で、社名・サービス名の検索が前年より伸びているスタートアップは次のとおりです。 "
         }
       ],
       "error": null
@@ -91,39 +91,39 @@
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
         {
-          "title": "2027年の競合他社分析ツールおすすめ 16 選 (比較)",
-          "titleOrig": "16 best competitor analysis tools for 2027 (compared)",
-          "link": "https://www.semrush.com/blog/competitor-analysis-tools/",
-          "date": "Fri, 27 Nov 2026 15:14:00 +0000",
-          "summary": "Compare 16 competitor analysis tools for SEO, AI visibility, social media, and more, with starting prices and free options."
+          "title": "検索エンジンはAIコンテンツを検出できますか？（そして、検索エンジンは気にしているのでしょうか？）",
+          "titleOrig": "Can search engines detect AI content? (And do they care?)",
+          "link": "https://www.semrush.com/blog/can-search-engines-detect-ai-content/",
+          "date": "Tue, 01 Dec 2026 11:20:00 +0000",
+          "summary": "Can search engines detect AI content? Pages that read as AI-written held just 10% of No. 1 spots in our study."
         },
         {
-          "title": "マーケティングファネル：その概要と構築方法",
-          "titleOrig": "The marketing funnel: what it is and how to build one",
-          "link": "https://www.semrush.com/blog/marketing-funnel/",
-          "date": "Thu, 26 Nov 2026 15:08:00 +0000",
-          "summary": "Marketing funnels model the customer journey. Follow these 5 steps to build your own."
+          "title": "ChatGPT広告：掲載方法とコスト管理の方法",
+          "titleOrig": "ChatGPT ads: How to run them and control your costs",
+          "link": "https://www.semrush.com/blog/run-ads-on-chatgpt/",
+          "date": "Tue, 01 Dec 2026 11:07:00 +0000",
+          "summary": "Learn how to run ChatGPT ads. Set up Ads Manager, launch your first campaign, control costs, and measure results against paid search."
         },
         {
-          "title": "ブランドの認知度を高めるためのコンテンツマーケティングのヒント14選",
-          "titleOrig": "14 Content marketing tips to improve your brand visibility",
-          "link": "https://www.semrush.com/blog/content-marketing-tips/",
-          "date": "Thu, 26 Nov 2026 11:48:00 +0000",
-          "summary": "Use these 14 content marketing tips to plan, create, distribute, and optimize content that‘s built to be found and cited in search and AI answers"
+          "title": "コンテンツエンジニアリングとは？ステップバイステップガイド",
+          "titleOrig": "What is content engineering? A step-by-step guide",
+          "link": "https://www.semrush.com/blog/content-engineering/",
+          "date": "Tue, 01 Dec 2026 10:51:00 +0000",
+          "summary": "Content engineering is building repeatable systems for content production. Build yours with Claude Code."
         },
         {
-          "title": "2027年にサイトへのバックリンクを獲得するために実際に効果のある10の戦術",
-          "titleOrig": "10 tactics that actually work to get backlinks to your site in 2027",
-          "link": "https://www.semrush.com/blog/how-to-get-backlinks/",
-          "date": "Wed, 25 Nov 2026 14:58:00 +0000",
-          "summary": "Here’s how to get quality backlinks to your website + what real SEO practitioners are saying still drives results."
+          "title": "AIの可視性に関するReddit戦略：2027年に向けた変更点とは？",
+          "titleOrig": "Reddit strategy for AI visibility: What's changed for 2027?",
+          "link": "https://www.semrush.com/blog/reddit-strategy-for-ai-visibility/",
+          "date": "Mon, 30 Nov 2026 10:55:00 +0000",
+          "summary": "Build a Reddit strategy for AI visibility on current data. Find the Reddit threads AI platforms cite, decide where to participate, and measure the impact."
         },
         {
-          "title": "Semrushの履歴データを使用する10の方法（例付き）",
-          "titleOrig": "10 ways to use Semrush historical data (with examples)",
-          "link": "https://www.semrush.com/blog/semrush-historical-data/",
-          "date": "Wed, 25 Nov 2026 12:07:00 +0000",
-          "summary": "Learn 10 ways to use Semrush historical data to diagnose traffic drops, track keyword ranking history, spot seasonality, and research AI visibility."
+          "title": "DIY SEO：誰でも結果を出せる6つのステップ",
+          "titleOrig": "DIY SEO: 6 steps anyone can follow to get results",
+          "link": "https://www.semrush.com/blog/diy-seo/",
+          "date": "Mon, 30 Nov 2026 10:39:00 +0000",
+          "summary": "You can DIY your SEO with a mix of free + paid tools by following Semrush’s 6-step framework."
         }
       ],
       "error": null
@@ -203,7 +203,21 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "Geminiがゴールデンステートの組織とファンにとってのゲームを変えている方法。",
+          "title": "エージェントがソフトウェアエンジニアリングを変革する方法",
+          "titleOrig": "How agents are reshaping software engineering",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "date": "Mon, 30 Nov 2026 17:00:00 +0000",
+          "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
+        },
+        {
+          "title": "検索サービスの履歴に関する新しいモデルトレーニングコントロールを導入します。",
+          "titleOrig": "We're rolling out a new model training control for Search Services History.",
+          "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "date": "Mon, 30 Nov 2026 15:00:00 +0000",
+          "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+        },
+        {
+          "title": "Geminiがゴールデンステートの組織とファンを変革している方法。",
           "titleOrig": "How Gemini is changing the game for Golden State's organization and fans.",
           "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
           "date": "Tue, 24 Nov 2026 16:00:00 +0000",
@@ -217,25 +231,11 @@
           "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
         },
         {
-          "title": "Gemini APIのツール取得機能のご紹介",
+          "title": "Gemini APIのツール検索機能のご紹介",
           "titleOrig": "Introducing Tool Retrieval in the Gemini API",
           "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
           "date": "Thu, 19 Nov 2026 18:00:00 +0000",
           "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API."
-        },
-        {
-          "title": "ウォルター・アイザックソン氏が語る、AI時代の好奇心と創造性。",
-          "titleOrig": "Walter Isaacson on curiosity and creativity in the AI age.",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-          "date": "Thu, 19 Nov 2026 17:00:00 +0000",
-          "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode."
-        },
-        {
-          "title": "Geminiアプリが、メモリ容量の少ないAndroid端末でも利用できるようになりました。",
-          "titleOrig": "The Gemini app is now available on lower-memory Android devices.",
-          "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-          "date": "Wed, 18 Nov 2026 17:00:00 +0000",
-          "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today."
         }
       ],
       "error": null
@@ -345,7 +345,7 @@
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.15.1. New Added the Web viewer core plugin. With Open external links turned on in its settings, links to web pages open in an in-app b"
         },
         {
-          "title": "Obsidian 1.15.1 デスクトップ（公開）",
+          "title": "Obsidian 1.15.1 デスクトップ版（公開版）",
           "titleOrig": "Obsidian 1.15.1 Desktop (Public)",
           "link": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
           "date": "2026-11-12T00:00:00.000Z",
@@ -359,7 +359,7 @@
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.15.1. New Added the Web viewer core plugin. With Open external links turned on in its settings, links to web pages open in an in-app b"
         },
         {
-          "title": "Obsidian 1.15.1 デスクトップ（早期アクセス）",
+          "title": "Obsidian 1.15.1 デスクトップ版（早期アクセス）",
           "titleOrig": "Obsidian 1.15.1 Desktop (Early access)",
           "link": "https://obsidian.md/changelog/2026-11-03-desktop-v1.15.1/",
           "date": "2026-11-03T00:00:00.000Z",
@@ -383,6 +383,20 @@
       "feedUrl": "https://github.blog/feed/",
       "items": [
         {
+          "title": "エージェントを増やし、死角を減らす：GitHub Copilotのコードレビューの内側",
+          "titleOrig": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "date": "Mon, 30 Nov 2026 17:30:00 +0000",
+          "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blo"
+        },
+        {
+          "title": "プライベートな脆弱性報告がGitHubのオープンソースセキュリティを変革",
+          "titleOrig": "Private vulnerability reporting is reshaping open source security on GitHub",
+          "link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+          "date": "Mon, 30 Nov 2026 16:00:00 +0000",
+          "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata,"
+        },
+        {
           "title": "AI時代の遊びの芸術",
           "titleOrig": "Art of play in the age of AI",
           "link": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
@@ -397,25 +411,11 @@
           "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application moderniz"
         },
         {
-          "title": "これらは、開発者が実際に欲しいと思うギフトです。",
+          "title": "これらは開発者が本当に欲しいギフトです",
           "titleOrig": "These are the gifts developers will actually want",
           "link": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
           "date": "Tue, 24 Nov 2026 16:00:00 +0000",
           "summary": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will "
-        },
-        {
-          "title": "オープンソースの最大の利点は、みんなで一緒に作り上げることです。",
-          "titleOrig": "The best things in open source are built together",
-          "link": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-          "date": "Thu, 19 Nov 2026 16:00:00 +0000",
-          "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on "
-        },
-        {
-          "title": "メンテナーが必要としているのは、AIによるバグレポートの増加ではなく、修正です。 ",
-          "titleOrig": "Maintainers don’t need more AI bug reports. They need fixes. ",
-          "link": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-          "date": "Tue, 17 Nov 2026 18:29:29 +0000",
-          "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have a"
         }
       ],
       "error": null
