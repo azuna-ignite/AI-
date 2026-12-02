@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T14:46:49.682Z",
+  "fetchedAt": "2026-12-02T20:30:53.701Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -9,39 +9,8 @@
       "type": "youtube",
       "handle": "@mieruca-channel",
       "feedUrl": "",
-      "items": [
-        {
-          "title": "Googleが12月コア アップデートを事前予告。12月後半〜年またぎで大きく動く可能性｜SEO Weekly Update",
-          "link": "https://www.youtube.com/watch?v=TLahfcknAL4",
-          "date": "2026-11-29T22:30:30.000Z",
-          "summary": ""
-        },
-        {
-          "title": "GA4・ヒートマップをAIで分析｜サイトの改善点はどこまで見つかる？",
-          "link": "https://www.youtube.com/watch?v=SaD8FqUOCdM",
-          "date": "2026-11-25T23:00:38.000Z",
-          "summary": ""
-        },
-        {
-          "title": "世界の上位100万サイトで総訪問数が12%減。大手への集中は進んだのか？｜SEO Weekly Update",
-          "link": "https://www.youtube.com/watch?v=T3cO8uxVqKM",
-          "date": "2026-11-23T22:30:10.000Z",
-          "summary": ""
-        },
-        {
-          "title": "AI生成コンテンツはSEOで不利？Google公式ガイダンスの更新点とスパムになる使い方",
-          "link": "https://www.youtube.com/watch?v=nUp1coqcgtg",
-          "date": "2026-11-17T23:00:04.000Z",
-          "summary": ""
-        },
-        {
-          "title": "【2026年11月】Googleコアアップデート開始｜展開中にやるべきこと・やらないこと｜SEO Weekly Update",
-          "link": "https://www.youtube.com/watch?v=Nu1HqbjVI9w",
-          "date": "2026-11-15T22:30:13.000Z",
-          "summary": ""
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "no_url"
     },
     {
       "tool": "Ahrefs",
@@ -50,6 +19,12 @@
       "sourceType": "tool",
       "feedUrl": "https://ahrefs.com/blog/ja/feed/",
       "items": [
+        {
+          "title": "AI による概要が多い国は？国別ランキング【2026 年版】日本は 2 位（51.8%）｜2 億 1,700 万クエリを分析",
+          "link": "https://ahrefs.com/ja/blog/ai-overviews-international/",
+          "date": "Wed, 02 Dec 2026 08:26:32 +0000",
+          "summary": "「AI による概要」が表示される割合を国別に比較。Ahrefs Brand Radar の 2 億 1,700 万クエリ分析では、日本は 51.8% で 2 位、米国は 44.6% で 15 位。上位 50 カ国のカバー率ランキングを掲載しています。"
+        },
         {
           "title": "日本の利用者は、どこで Ahrefs を知り、どう使い始めるのか。国際マーケティング責任者のエリックに聞く",
           "link": "https://ahrefs.com/ja/blog/interview-erik-ahrefs-japan-2026/",
@@ -73,12 +48,6 @@
           "link": "https://ahrefs.com/ja/blog/google-ai-mode-new/",
           "date": "Thu, 19 Nov 2026 07:16:03 +0000",
           "summary": "Google 検索の AI モードとは何か、使い方・出し方と消し方、AI による概要や Gem­i­ni との違いを解説します。日本の AI モードでよく引用されるサイトを Ahrefs のデータで紹介し、自社サイトが引用されているかを調べる方法もまとめました。"
-        },
-        {
-          "title": "AEO 対策で重視すべきメンションの種類は？AI 可視性との相関を 2.6 億プロンプトで分析【Reddit・ニュース・YouTube 比較】",
-          "link": "https://ahrefs.com/ja/blog/mention-types-ai-visibility/",
-          "date": "Fri, 13 Nov 2026 06:53:35 +0000",
-          "summary": "GEO 対策で重視すべきメンションの種類を、1 万ブランド・2.6 億件の AI プロンプトで検証。Reddit は相関 0.75 で最強、ニュース記事は 0.67 と一般ページの 0.70 を下回る結果に。PR 施策の優先順位づけに役立つデータを紹介します。"
         }
       ],
       "error": null
@@ -90,6 +59,20 @@
       "sourceType": "tool",
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
+        {
+          "title": "SemrushとPeec AIの比較：プロンプトを追跡する？それとも勝ち取る？",
+          "titleOrig": "Semrush vs. Peec AI: Track prompts, or win them?",
+          "link": "https://www.semrush.com/blog/semrush-vs-peec-ai/",
+          "date": "Wed, 02 Dec 2026 12:33:00 +0000",
+          "summary": "Semrush vs. Peec AI: compare prompt tracking, citation data, pricing, and enterprise features to see which AI visibility platform fits your team."
+        },
+        {
+          "title": "パイロットテストでAI可視化プラットフォームを選ぶ方法",
+          "titleOrig": "How to choose an AI visibility platform with a pilot test",
+          "link": "https://www.semrush.com/blog/choosing-ai-visibility-provider/",
+          "date": "Wed, 02 Dec 2026 12:23:00 +0000",
+          "summary": "Learn how to choose an AI visibility platform with a one-week pilot: what to check, what to ask in demos, and a free scorecard to compare your list."
+        },
         {
           "title": "検索エンジンはAIコンテンツを検出できますか？（そして、検索エンジンは気にしているのでしょうか？）",
           "titleOrig": "Can search engines detect AI content? (And do they care?)",
@@ -110,20 +93,6 @@
           "link": "https://www.semrush.com/blog/content-engineering/",
           "date": "Tue, 01 Dec 2026 10:51:00 +0000",
           "summary": "Content engineering is building repeatable systems for content production. Build yours with Claude Code."
-        },
-        {
-          "title": "AIの可視性に関するReddit戦略：2027年に向けた変更点とは？",
-          "titleOrig": "Reddit strategy for AI visibility: What's changed for 2027?",
-          "link": "https://www.semrush.com/blog/reddit-strategy-for-ai-visibility/",
-          "date": "Mon, 30 Nov 2026 10:55:00 +0000",
-          "summary": "Build a Reddit strategy for AI visibility on current data. Find the Reddit threads AI platforms cite, decide where to participate, and measure the impact."
-        },
-        {
-          "title": "DIY SEO：誰でも結果を出せる6つのステップ",
-          "titleOrig": "DIY SEO: 6 steps anyone can follow to get results",
-          "link": "https://www.semrush.com/blog/diy-seo/",
-          "date": "Mon, 30 Nov 2026 10:39:00 +0000",
-          "summary": "You can DIY your SEO with a mix of free + paid tools by following Semrush’s 6-step framework."
         }
       ],
       "error": null
@@ -154,6 +123,12 @@
       "feedUrl": "https://rakkokeyword.com/techo/feed/",
       "items": [
         {
+          "title": "AIO対策とは？AIによる概要に引用される5つの手順",
+          "link": "https://rakkokeyword.com/techo/what-is-aio-how-to-be-cited/",
+          "date": "Wed, 02 Dec 2026 08:48:55 +0000",
+          "summary": "AIO対策とは、Googleの「AIによる概要」などAIの回答に、自社のページを情報源として引用・紹介してもらうための取り組みです。Googleは特別な最適化は不要と説明しており、SEOの土台の上で「質問に結論から答える ..."
+        },
+        {
           "title": "楽天SEO対策とは？検索される商品名と上位表示のコツを解説",
           "link": "https://rakkokeyword.com/techo/rakuten-seo-ranking-tips/",
           "date": "Thu, 26 Nov 2026 00:34:29 +0000",
@@ -176,12 +151,6 @@
           "link": "https://rakkokeyword.com/techo/how-to-write-review-articles-selling-keywords/",
           "date": "Tue, 10 Nov 2026 07:08:10 +0000",
           "summary": "レビュー記事は、決まった「型」に沿って書き、読者が実際に検索している言葉を見出しに入れるだけで、成約に近づきます。 センスや文章力よりも、構成と言葉選びで差がつく記事です。 この記事では、アフィリエイトで商品を紹介したい ..."
-        },
-        {
-          "title": "比較記事の書き方は？読者が選べる構成と商品選定のコツ",
-          "link": "https://rakkokeyword.com/techo/how-to-write-comparison-articles/",
-          "date": "Tue, 10 Nov 2026 06:13:29 +0000",
-          "summary": "比較記事は、「読者が選べる構成」と「比較する商品の選び方」の2つを押さえれば、スペックの羅列から抜け出せます。 構成には型があり、商品選びもキーワードから逆算すれば迷いません。 この記事では、アフィリエイトで比較記事を書 ..."
         }
       ],
       "error": null
@@ -231,7 +200,7 @@
           "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
         },
         {
-          "title": "Gemini APIのツール検索機能のご紹介",
+          "title": "Gemini APIにおけるツール取得の導入",
           "titleOrig": "Introducing Tool Retrieval in the Gemini API",
           "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
           "date": "Thu, 19 Nov 2026 18:00:00 +0000",
@@ -293,6 +262,13 @@
       "feedUrl": "https://wordpress.org/news/feed/",
       "items": [
         {
+          "title": "WordPress 7.2リリース候補版4",
+          "titleOrig": "WordPress 7.2 Release Candidate 4",
+          "link": "https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/",
+          "date": "Tue, 01 Dec 2026 15:32:06 +0000",
+          "summary": "This version of the WordPress software is still under development. Please do not install, run, or test this version of WordPress on production or mission-critical websites. Instead, it’s recommended t"
+        },
+        {
           "title": "WordPress 7.2 リリース候補版 3",
           "titleOrig": "WordPress 7.2 Release Candidate 3",
           "link": "https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-3/",
@@ -314,18 +290,11 @@
           "summary": "From July through September 2026, the WordPress Community organized 39 events with the financial support of the project’s five Global Partners: Jetpack, WordPress.com, WooCommerce, Bluehost, and Hosti"
         },
         {
-          "title": "WordPressクレジットで翻訳を促進",
+          "title": "WordPressクレジットで翻訳を強化",
           "titleOrig": "WordPress Credits Boost Translation",
           "link": "https://wordpress.org/news/2026/11/wp-credits-boost-translation/",
           "date": "Fri, 20 Nov 2026 13:48:10 +0000",
           "summary": "Contributors to the Costa Rican Spanish locale are making WordPress more accessible to Spanish-speaking communities in Costa Rica. Students from local schools and universities have joined the Polyglot"
-        },
-        {
-          "title": "WordPress 7.1.5 リリース",
-          "titleOrig": "WordPress 7.1.5 Release",
-          "link": "https://wordpress.org/news/2026/11/wordpress-7-1-5-release/",
-          "date": "Wed, 18 Nov 2026 17:08:59 +0000",
-          "summary": "This security release features fixes for multiple issues. Because this is a security release, it is recommended that you update your sites immediately. You can download WordPress 7.1.5 from WordPress."
         }
       ],
       "error": null
@@ -337,6 +306,20 @@
       "sourceType": "tool",
       "feedUrl": "https://obsidian.md/changelog.xml",
       "items": [
+        {
+          "title": "Obsidian 1.16.0モバイル（早期アクセス）",
+          "titleOrig": "Obsidian 1.16.0 Mobile (Early access)",
+          "link": "https://obsidian.md/changelog/2026-12-02-mobile-v1.16.0/",
+          "date": "2026-12-02T00:00:00.000Z",
+          "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.0. This update introduces a native mobile interface, a formatting keyboard and Markdown Gamepad, built-in scanning and drawing, and"
+        },
+        {
+          "title": "Obsidian 1.16.0 デスクトップ版（早期アクセス）",
+          "titleOrig": "Obsidian 1.16.0 Desktop (Early access)",
+          "link": "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/",
+          "date": "2026-12-02T00:00:00.000Z",
+          "summary": "This update introduces a date and time picker with format settings, a default template for new notes, tag renaming, and faster startup. Date picker and format settings Date and time properties now hav"
+        },
         {
           "title": "Obsidian 1.15.1モバイル（公開）",
           "titleOrig": "Obsidian 1.15.1 Mobile (Public)",
@@ -357,20 +340,6 @@
           "link": "https://obsidian.md/changelog/2026-11-03-mobile-v1.15.1/",
           "date": "2026-11-03T00:00:00.000Z",
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.15.1. New Added the Web viewer core plugin. With Open external links turned on in its settings, links to web pages open in an in-app b"
-        },
-        {
-          "title": "Obsidian 1.15.1 デスクトップ版（早期アクセス）",
-          "titleOrig": "Obsidian 1.15.1 Desktop (Early access)",
-          "link": "https://obsidian.md/changelog/2026-11-03-desktop-v1.15.1/",
-          "date": "2026-11-03T00:00:00.000Z",
-          "summary": "Search Added Relevance sort option that sorts notes based on the best match for your query. Search and search filters in other views (e.g. Backlinks, Outline and Bookmarks) now ignore accents, so cafe"
-        },
-        {
-          "title": "Obsidian 1.15モバイル（公開）",
-          "titleOrig": "Obsidian 1.15 Mobile (Public)",
-          "link": "https://obsidian.md/changelog/2026-11-02-mobile-v1.15.0/",
-          "date": "2026-11-02T00:00:00.000Z",
-          "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.15.0. PDF export You can now export notes to PDF on iOS and Android. Voice capture on iOS Quick Capture can now record voice notes and"
         }
       ],
       "error": null
@@ -383,39 +352,39 @@
       "feedUrl": "https://github.blog/feed/",
       "items": [
         {
+          "title": "AIがより多くのコードを書く場合、どのように安全に構築できますか？",
+          "titleOrig": "How do you build securely when AI is writing more of the code?",
+          "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+          "date": "Wed, 02 Dec 2026 18:30:34 +0000",
+          "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI i"
+        },
+        {
           "title": "エージェントを増やし、死角を減らす：GitHub Copilotのコードレビューの内側",
           "titleOrig": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
           "date": "Mon, 30 Nov 2026 17:30:00 +0000",
           "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blo"
         },
         {
           "title": "プライベートな脆弱性報告がGitHubのオープンソースセキュリティを変革",
           "titleOrig": "Private vulnerability reporting is reshaping open source security on GitHub",
-          "link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+          "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
           "date": "Mon, 30 Nov 2026 16:00:00 +0000",
           "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata,"
         },
         {
           "title": "AI時代の遊びの芸術",
           "titleOrig": "Art of play in the age of AI",
-          "link": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+          "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
           "date": "Wed, 25 Nov 2026 16:00:00 +0000",
-          "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI"
+          "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI"
         },
         {
           "title": "アプリケーションのモダナイゼーションにおける次の安全なステップの選び方",
           "titleOrig": "How to choose the next safe step in application modernization",
-          "link": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
           "date": "Wed, 25 Nov 2026 15:00:00 +0000",
           "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application moderniz"
-        },
-        {
-          "title": "これらは開発者が本当に欲しいギフトです",
-          "titleOrig": "These are the gifts developers will actually want",
-          "link": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-          "date": "Tue, 24 Nov 2026 16:00:00 +0000",
-          "summary": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will "
         }
       ],
       "error": null
