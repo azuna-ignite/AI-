@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T00:05:33.774Z",
+  "fetchedAt": "2026-12-06T06:15:25.432Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -63,6 +63,12 @@
           "summary": "日本語に訳した製品ページを用意しても、初めて訪れた人が知りたい使い方にたどり着けるとは限りません。Ahrefs の国際マーケティング・製品ローカリゼーション責任者を務めるエリックが、日本の利用者との対話から見直したのは、訳文よりも、何をどの順番で伝えるかという点でした。 2026 年 11 月 26 日に開催した Ahrefs Mar­ket­ing Hub Tokyo, Win­ter 2026"
         },
         {
+          "title": "AI 検索は「購買意思決定チャネル」 LANY 竹内 渓太氏が語る、成果につながる LLMO の型と実践事例",
+          "link": "https://ahrefs.com/ja/blog/marketing-hub-tokyo-2026-lany/",
+          "date": "Tue, 01 Dec 2026 06:28:57 +0000",
+          "summary": "Ahrefs Mar­ket­ing Hub Tokyo, Win­ter 2026 で LANY 竹内 渓太氏が講演。AI 検索を「購買意思決定チャネル」と捉え直す考え方、LANY 式 LLMO フレームワークの 4 ステップ、転職エージェントや広告メディアの実践事例を紹介します。"
+        },
+        {
           "title": "ドメインレーティング（DR4）プレビュー｜Ahrefs のドメインパワー新モデルで何が変わる？サブドメイン別スコアと対象ドメイン約半減を解説",
           "link": "https://ahrefs.com/ja/blog/domain-rating-dr4/",
           "date": "Wed, 25 Nov 2026 02:27:57 +0000",
@@ -73,12 +79,6 @@
           "link": "https://ahrefs.com/ja/blog/ahrefs-mcp-server-guide/",
           "date": "Tue, 24 Nov 2026 01:12:30 +0000",
           "summary": "Ahrefs MCP サーバーの仕組みと主要 AI への接続手順を徹底解説。最新の SEO データをリアルタイム取得し、SEO 競合分析や被リンクチェック、SEO レポート作成を対話だけで完結させる 3 つの実践ワークフローをお届けします。"
-        },
-        {
-          "title": "Google AI モードとは？使い方・消し方と、AI による概要との違いをデータで解説",
-          "link": "https://ahrefs.com/ja/blog/google-ai-mode-new/",
-          "date": "Thu, 19 Nov 2026 07:16:03 +0000",
-          "summary": "Google 検索の AI モードとは何か、使い方・出し方と消し方、AI による概要や Gem­i­ni との違いを解説します。日本の AI モードでよく引用されるサイトを Ahrefs のデータで紹介し、自社サイトが引用されているかを調べる方法もまとめました。"
         }
       ],
       "error": null
@@ -210,7 +210,7 @@
           "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache."
         },
         {
-          "title": "2026年11月に発表した最新のAIニュース",
+          "title": "2026年11月に発表した最新のAI関連ニュース",
           "titleOrig": "The latest AI news we announced in November 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
           "date": "Thu, 03 Dec 2026 17:00:00 +0000",
@@ -321,7 +321,7 @@
           "summary": "From July through September 2026, the WordPress Community organized 39 events with the financial support of the project’s five Global Partners: Jetpack, WordPress.com, WooCommerce, Bluehost, and Hosti"
         },
         {
-          "title": "WordPressクレジットで翻訳を促進",
+          "title": "WordPressクレジットで翻訳を強化",
           "titleOrig": "WordPress Credits Boost Translation",
           "link": "https://wordpress.org/news/2026/11/wp-credits-boost-translation/",
           "date": "Fri, 20 Nov 2026 13:48:10 +0000",
@@ -359,7 +359,7 @@
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.15.1. New Added the Web viewer core plugin. With Open external links turned on in its settings, links to web pages open in an in-app b"
         },
         {
-          "title": "Obsidian 1.15.1 デスクトップ版（公開版）",
+          "title": "Obsidian 1.15.1 デスクトップ（公開）",
           "titleOrig": "Obsidian 1.15.1 Desktop (Public)",
           "link": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
           "date": "2026-11-12T00:00:00.000Z",
@@ -390,7 +390,7 @@
           "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI i"
         },
         {
-          "title": "エージェントを増やし、死角を減らす：GitHub Copilotのコードレビューの内側",
+          "title": "エージェントを増やし、死角を減らす：GitHub Copilotのコードレビューの内部事情",
           "titleOrig": "More agents, fewer blind spots: Inside GitHub Copilot code review",
           "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
           "date": "Mon, 30 Nov 2026 17:30:00 +0000",
@@ -411,7 +411,7 @@
           "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI"
         },
         {
-          "title": "アプリケーションのモダナイゼーションにおいて、次の安全なステップを選ぶ方法",
+          "title": "アプリケーションのモダナイゼーションにおける次の安全なステップの選び方",
           "titleOrig": "How to choose the next safe step in application modernization",
           "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
           "date": "Wed, 25 Nov 2026 15:00:00 +0000",
