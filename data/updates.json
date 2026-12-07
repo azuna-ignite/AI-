@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T06:15:25.432Z",
+  "fetchedAt": "2026-12-07T06:44:00.849Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -10,6 +10,12 @@
       "handle": "@mieruca-channel",
       "feedUrl": "",
       "items": [
+        {
+          "title": "AI Overviews・AI モードのクリック数・CTRが解禁！Googleサーチコンソール4つの新機能｜SEO Weekly Update",
+          "link": "https://www.youtube.com/watch?v=k_d9XXJ0oM8",
+          "date": "2026-12-06T22:30:28.000Z",
+          "summary": ""
+        },
         {
           "title": "【AIO対策】AI検索で自社を正しく伝えるには？会社・サービス・事例をつなぐ情報設計",
           "link": "https://www.youtube.com/watch?v=6VGKj6CcroQ",
@@ -32,12 +38,6 @@
           "title": "世界の上位100万サイトで総訪問数が12%減。大手への集中は進んだのか？｜SEO Weekly Update",
           "link": "https://www.youtube.com/watch?v=T3cO8uxVqKM",
           "date": "2026-11-23T22:30:10.000Z",
-          "summary": ""
-        },
-        {
-          "title": "AI生成コンテンツはSEOで不利？Google公式ガイダンスの更新点とスパムになる使い方",
-          "link": "https://www.youtube.com/watch?v=nUp1coqcgtg",
-          "date": "2026-11-17T23:00:04.000Z",
           "summary": ""
         }
       ],
@@ -210,7 +210,7 @@
           "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache."
         },
         {
-          "title": "2026年11月に発表した最新のAI関連ニュース",
+          "title": "2026年11月に発表した最新のAIニュース",
           "titleOrig": "The latest AI news we announced in November 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
           "date": "Thu, 03 Dec 2026 17:00:00 +0000",
