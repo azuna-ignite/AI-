@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T06:44:00.849Z",
+  "fetchedAt": "2026-12-09T10:05:46.106Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -10,6 +10,12 @@
       "handle": "@mieruca-channel",
       "feedUrl": "",
       "items": [
+        {
+          "title": "構造化データとは？SEO効果・リッチリザルト・AI検索との関係まで徹底解説",
+          "link": "https://www.youtube.com/watch?v=mB69c8fEUfI",
+          "date": "2026-12-08T23:00:31.000Z",
+          "summary": ""
+        },
         {
           "title": "AI Overviews・AI モードのクリック数・CTRが解禁！Googleサーチコンソール4つの新機能｜SEO Weekly Update",
           "link": "https://www.youtube.com/watch?v=k_d9XXJ0oM8",
@@ -32,12 +38,6 @@
           "title": "GA4・ヒートマップをAIで分析｜サイトの改善点はどこまで見つかる？",
           "link": "https://www.youtube.com/watch?v=SaD8FqUOCdM",
           "date": "2026-11-25T23:00:38.000Z",
-          "summary": ""
-        },
-        {
-          "title": "世界の上位100万サイトで総訪問数が12%減。大手への集中は進んだのか？｜SEO Weekly Update",
-          "link": "https://www.youtube.com/watch?v=T3cO8uxVqKM",
-          "date": "2026-11-23T22:30:10.000Z",
           "summary": ""
         }
       ],
@@ -91,6 +91,20 @@
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
         {
+          "title": "Semrush MCPで検索需要の変化を追跡する方法",
+          "titleOrig": "How to track changes in search demand with Semrush MCP",
+          "link": "https://www.semrush.com/blog/track-changes-in-search-demand/",
+          "date": "Tue, 08 Dec 2026 10:13:00 +0000",
+          "summary": "Track changes in search demand with eight Semrush MCP prompts that turn rising and falling topics into a week-by-week publishing plan."
+        },
+        {
+          "title": "Google Search ConsoleがAI検索のクリック数をレポートするようになりました",
+          "titleOrig": "Google Search Console now reports AI search clicks",
+          "link": "https://www.semrush.com/blog/google-search-console-reports-ai-search-clicks/",
+          "date": "Mon, 07 Dec 2026 12:03:00 +0000",
+          "summary": "Search Console‘s generative AI report now breaks out clicks and CTR by page, so you can see what AI Overviews and AI Mode send you."
+        },
+        {
           "title": "小規模ブランドにとって、AI検索の機会はロングテールにあります",
           "titleOrig": "For smaller brands, the AI search opportunity is in the long tail",
           "link": "https://www.semrush.com/blog/for-smaller-brands-the-ai-search-opportunity-is-in-the-long-tail/",
@@ -98,7 +112,7 @@
           "summary": "Learn how smaller brands can improve AI visibility by focusing on specific prompts that match their strengths and business model."
         },
         {
-          "title": "AIの引用とメンション：違いと両方の追跡方法",
+          "title": "AIの引用とメンション：違いと両方を追跡する方法",
           "titleOrig": "AI citations vs. mentions: differences and how to track both",
           "link": "https://www.semrush.com/blog/ai-citations-vs-mentions/",
           "date": "Thu, 03 Dec 2026 14:54:00 +0000",
@@ -110,20 +124,6 @@
           "link": "https://www.semrush.com/blog/ai-reputation-management/",
           "date": "Thu, 03 Dec 2026 14:41:00 +0000",
           "summary": "AI reputation management fixes what chatbots get wrong about your brand. 57.5% of AI users have skipped a purchase over a chatbot‘s answer."
-        },
-        {
-          "title": "SemrushとPeec AIの比較：プロンプトを追跡する？それとも勝ち取る？",
-          "titleOrig": "Semrush vs. Peec AI: Track prompts, or win them?",
-          "link": "https://www.semrush.com/blog/semrush-vs-peec-ai/",
-          "date": "Wed, 02 Dec 2026 12:33:00 +0000",
-          "summary": "Semrush vs. Peec AI: compare prompt tracking, citation data, pricing, and enterprise features to see which AI visibility platform fits your team."
-        },
-        {
-          "title": "パイロットテストでAI可視化プラットフォームを選ぶ方法",
-          "titleOrig": "How to choose an AI visibility platform with a pilot test",
-          "link": "https://www.semrush.com/blog/choosing-ai-visibility-provider/",
-          "date": "Wed, 02 Dec 2026 12:23:00 +0000",
-          "summary": "Learn how to choose an AI visibility platform with a one-week pilot: what to check, what to ask in demos, and a free scorecard to compare your list."
         }
       ],
       "error": null
@@ -154,6 +154,12 @@
       "feedUrl": "https://rakkokeyword.com/techo/feed/",
       "items": [
         {
+          "title": "記事のリサーチ方法は？執筆前に需要と切り口をつかむ手順",
+          "link": "https://rakkokeyword.com/techo/article-research-guide/",
+          "date": "Tue, 08 Dec 2026 00:09:43 +0000",
+          "summary": "記事のリサーチは、「需要（読者が知りたいこと）」と「切り口（自分の記事が選ばれる理由）」の2つをつかむ作業と決めると、迷わず進められます。 やみくもに情報を集めるのをやめて、決まった順番で調べるだけで、調べる範囲も時間も ..."
+        },
+        {
           "title": "ネットショップの集客方法は？需要から考える実践の手順",
           "link": "https://rakkokeyword.com/techo/online-shop-customer-acquisition-steps/",
           "date": "Thu, 03 Dec 2026 08:15:17 +0000",
@@ -176,12 +182,6 @@
           "link": "https://rakkokeyword.com/techo/how-to-increase-x-followers/",
           "date": "Mon, 16 Nov 2026 00:34:18 +0000",
           "summary": "Xのフォロワーは、投稿の回数よりも「誰に向けて、何を、どう届けるか」を整えると増え始めます。 必要なのは特別な裏技ではなく、アルゴリズムの仕組みに沿った土台作り・発信テーマ選び・交流の3つです。 この記事では、企業や個人 ..."
-        },
-        {
-          "title": "Threadsの伸ばし方は？フォロワーを増やす投稿のコツを解説",
-          "link": "https://rakkokeyword.com/techo/threads-follower-growth-tips/",
-          "date": "Mon, 16 Nov 2026 00:11:31 +0000",
-          "summary": "Threadsは、フォロワーが0人でも「おすすめ」フィードを通じて投稿が届くSNSです。 伸ばすために必要なのは、特別なテクニックよりも「会話が生まれる投稿」と「読まれる話題選び」の2つです。 この記事を読めば、フォロワ ..."
         }
       ],
       "error": null
@@ -203,6 +203,27 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
+          "title": "これまでにない最高の画像モデルであるNano Banana 3を使用して、検索で画像を生成および編集しましょう。",
+          "titleOrig": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "date": "Tue, 08 Dec 2026 17:00:00 +0000",
+          "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+        },
+        {
+          "title": "GoogleアナリティクスのAsk Advisorで、2027年の計画を立てる前に2026年にうまくいったことを確認しましょう。",
+          "titleOrig": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "date": "Tue, 08 Dec 2026 17:00:00 +0000",
+          "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
+        },
+        {
+          "title": "GoogleとKaggleの新しいAI評価集中コースに参加しましょう",
+          "titleOrig": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "date": "Mon, 07 Dec 2026 18:00:00 +0000",
+          "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+        },
+        {
           "title": "Gemini APIに会話中の指示を導入",
           "titleOrig": "Introducing mid-conversation instructions in the Gemini API",
           "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -210,32 +231,11 @@
           "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache."
         },
         {
-          "title": "2026年11月に発表した最新のAIニュース",
+          "title": "2026年11月に発表した最新のAI関連ニュース",
           "titleOrig": "The latest AI news we announced in November 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
           "date": "Thu, 03 Dec 2026 17:00:00 +0000",
           "summary": "Here are Google’s latest AI updates from November 2026"
-        },
-        {
-          "title": "双子座のホリデーシーズンにおける3つのトレンドと、試してみるべきプロンプト",
-          "titleOrig": "3 Gemini holiday trends — and prompts to try",
-          "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-          "date": "Thu, 03 Dec 2026 14:00:00 +0000",
-          "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
-        },
-        {
-          "title": "エージェントがソフトウェアエンジニアリングを変革する方法",
-          "titleOrig": "How agents are reshaping software engineering",
-          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-          "date": "Mon, 30 Nov 2026 17:00:00 +0000",
-          "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
-        },
-        {
-          "title": "検索サービスの履歴に関する新しいモデルトレーニングコントロールを導入します。",
-          "titleOrig": "We're rolling out a new model training control for Search Services History.",
-          "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-          "date": "Mon, 30 Nov 2026 15:00:00 +0000",
-          "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
         }
       ],
       "error": null
@@ -293,6 +293,13 @@
       "feedUrl": "https://wordpress.org/news/feed/",
       "items": [
         {
+          "title": "WordPress 7.2「Vince」",
+          "titleOrig": "WordPress 7.2 “Vince”",
+          "link": "https://wordpress.org/news/2026/12/vince/",
+          "date": "Tue, 08 Dec 2026 16:03:52 +0000",
+          "summary": "WordPress releases are named after jazz musicians who left a lasting mark on music. WordPress 7.2, code-named “Vince,” honors Vince Guaraldi, the gifted San Francisco pianist and composer whose warm, "
+        },
+        {
           "title": "WordPress 7.2 リリース候補版 4",
           "titleOrig": "WordPress 7.2 Release Candidate 4",
           "link": "https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/",
@@ -319,13 +326,6 @@
           "link": "https://wordpress.org/news/2026/11/global-partners-third-quarter-2026/",
           "date": "Fri, 20 Nov 2026 17:17:24 +0000",
           "summary": "From July through September 2026, the WordPress Community organized 39 events with the financial support of the project’s five Global Partners: Jetpack, WordPress.com, WooCommerce, Bluehost, and Hosti"
-        },
-        {
-          "title": "WordPressクレジットで翻訳を強化",
-          "titleOrig": "WordPress Credits Boost Translation",
-          "link": "https://wordpress.org/news/2026/11/wp-credits-boost-translation/",
-          "date": "Fri, 20 Nov 2026 13:48:10 +0000",
-          "summary": "Contributors to the Costa Rican Spanish locale are making WordPress more accessible to Spanish-speaking communities in Costa Rica. Students from local schools and universities have joined the Polyglot"
         }
       ],
       "error": null
@@ -359,7 +359,7 @@
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.15.1. New Added the Web viewer core plugin. With Open external links turned on in its settings, links to web pages open in an in-app b"
         },
         {
-          "title": "Obsidian 1.15.1 デスクトップ（公開）",
+          "title": "Obsidian 1.15.1 デスクトップ版（公開）",
           "titleOrig": "Obsidian 1.15.1 Desktop (Public)",
           "link": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
           "date": "2026-11-12T00:00:00.000Z",
@@ -383,39 +383,39 @@
       "feedUrl": "https://github.blog/feed/",
       "items": [
         {
-          "title": "AIがより多くのコードを書く場合、どのように安全に構築できますか？",
+          "title": "gh secureで2分でリポジトリを保護",
+          "titleOrig": "Secure your repository in two minutes with gh secure",
+          "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+          "date": "Tue, 08 Dec 2026 20:06:26 +0000",
+          "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first"
+        },
+        {
+          "title": "Copilot Fusion：コーディングエージェントの中でNo.1、コストは3分の1",
+          "titleOrig": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "date": "Mon, 07 Dec 2026 16:54:29 +0000",
+          "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Inde"
+        },
+        {
+          "title": "AIがより多くのコードを書くようになった場合、どのように安全に構築すればよいでしょうか？",
           "titleOrig": "How do you build securely when AI is writing more of the code?",
           "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
           "date": "Wed, 02 Dec 2026 18:30:34 +0000",
           "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI i"
         },
         {
-          "title": "エージェントを増やし、死角を減らす：GitHub Copilotのコードレビューの内部事情",
+          "title": "エージェントを増やし、死角を減らす：GitHub Copilotのコードレビューの内側",
           "titleOrig": "More agents, fewer blind spots: Inside GitHub Copilot code review",
           "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
           "date": "Mon, 30 Nov 2026 17:30:00 +0000",
           "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blo"
         },
         {
-          "title": "プライベートな脆弱性報告がGitHubのオープンソースセキュリティを変革",
+          "title": "プライベートな脆弱性レポートがGitHubのオープンソースセキュリティを変革",
           "titleOrig": "Private vulnerability reporting is reshaping open source security on GitHub",
           "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
           "date": "Mon, 30 Nov 2026 16:00:00 +0000",
           "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata,"
-        },
-        {
-          "title": "AI時代の遊びの芸術",
-          "titleOrig": "Art of play in the age of AI",
-          "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-          "date": "Wed, 25 Nov 2026 16:00:00 +0000",
-          "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI"
-        },
-        {
-          "title": "アプリケーションのモダナイゼーションにおける次の安全なステップの選び方",
-          "titleOrig": "How to choose the next safe step in application modernization",
-          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-          "date": "Wed, 25 Nov 2026 15:00:00 +0000",
-          "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application moderniz"
         }
       ],
       "error": null
