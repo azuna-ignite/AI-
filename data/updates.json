@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T10:05:46.106Z",
+  "fetchedAt": "2026-12-11T13:59:25.005Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -10,6 +10,12 @@
       "handle": "@mieruca-channel",
       "feedUrl": "",
       "items": [
+        {
+          "title": "AIO（AI検索最適化）とは？SEOとの違い、AIO対策のやり方と効果測定",
+          "link": "https://www.youtube.com/watch?v=xJIkQ-3gETo",
+          "date": "2026-12-10T23:00:03.000Z",
+          "summary": ""
+        },
         {
           "title": "構造化データとは？SEO効果・リッチリザルト・AI検索との関係まで徹底解説",
           "link": "https://www.youtube.com/watch?v=mB69c8fEUfI",
@@ -33,12 +39,6 @@
           "link": "https://www.youtube.com/watch?v=TLahfcknAL4",
           "date": "2026-11-29T22:30:30.000Z",
           "summary": ""
-        },
-        {
-          "title": "GA4・ヒートマップをAIで分析｜サイトの改善点はどこまで見つかる？",
-          "link": "https://www.youtube.com/watch?v=SaD8FqUOCdM",
-          "date": "2026-11-25T23:00:38.000Z",
-          "summary": ""
         }
       ],
       "error": null
@@ -50,6 +50,18 @@
       "sourceType": "tool",
       "feedUrl": "https://ahrefs.com/blog/ja/feed/",
       "items": [
+        {
+          "title": "AI 検索時代の PR 戦略：プレスリリースを AI 引用されやすい形式に変える 5 つの書き方",
+          "link": "https://ahrefs.com/ja/blog/press-release-ai-citation-strategy/",
+          "date": "Fri, 11 Dec 2026 03:35:44 +0000",
+          "summary": "AI 検索対策や AEO 対策に直結するプレスリリースの書き方 5 選を徹底解説。検索クエリから逆算した見出し設計、出典・比較対象を明記する数値表記、 FAQ の追加、構造化データ、 Ahrefs ブランドレーダーでの効果測定まで実践的な PR 戦略を紹介します。"
+        },
+        {
+          "title": "ブランドレーダーのエンティティ認識で何が変わる？「Spring」「Apple」など一般名詞と混在するブランドの計測精度が劇的に向上",
+          "link": "https://ahrefs.com/ja/blog/brand-radar-entity-recognition/",
+          "date": "Fri, 11 Dec 2026 02:13:30 +0000",
+          "summary": "Ahrefs ブランドレーダーのエンティティ認識を徹底解説。「Spring」「Arc」「Note」の検証データをもとに、一般名詞や他社製品によるノイズを劇的に減らし、SEO やエンティティ AI での正確なブランド計測を実現する手順と応用策をお届けします。"
+        },
         {
           "title": "AI による概要が多い国は？国別ランキング【2026 年版】日本は 2 位（51.8%）｜2 億 1,700 万クエリを分析",
           "link": "https://ahrefs.com/ja/blog/ai-overviews-international/",
@@ -67,18 +79,6 @@
           "link": "https://ahrefs.com/ja/blog/marketing-hub-tokyo-2026-lany/",
           "date": "Tue, 01 Dec 2026 06:28:57 +0000",
           "summary": "Ahrefs Mar­ket­ing Hub Tokyo, Win­ter 2026 で LANY 竹内 渓太氏が講演。AI 検索を「購買意思決定チャネル」と捉え直す考え方、LANY 式 LLMO フレームワークの 4 ステップ、転職エージェントや広告メディアの実践事例を紹介します。"
-        },
-        {
-          "title": "ドメインレーティング（DR4）プレビュー｜Ahrefs のドメインパワー新モデルで何が変わる？サブドメイン別スコアと対象ドメイン約半減を解説",
-          "link": "https://ahrefs.com/ja/blog/domain-rating-dr4/",
-          "date": "Wed, 25 Nov 2026 02:27:57 +0000",
-          "summary": "Ahrefs のドメインレーティング（DR）が DR4 に更新予定です。対象ドメインは DR3 の約半分に絞られ、サブドメインにも個別の DR が付与されます。help.ahrefs.com は DR 91 から 75 に。変更点と確認方法を解説します。"
-        },
-        {
-          "title": "Ahrefs（エイチレフス）MCP サーバー徹底活用：AI に最新 SEO データをリアルタイムで取得させる実践ガイド",
-          "link": "https://ahrefs.com/ja/blog/ahrefs-mcp-server-guide/",
-          "date": "Tue, 24 Nov 2026 01:12:30 +0000",
-          "summary": "Ahrefs MCP サーバーの仕組みと主要 AI への接続手順を徹底解説。最新の SEO データをリアルタイム取得し、SEO 競合分析や被リンクチェック、SEO レポート作成を対話だけで完結させる 3 つの実践ワークフローをお届けします。"
         }
       ],
       "error": null
@@ -90,6 +90,20 @@
       "sourceType": "tool",
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
+        {
+          "title": "ウェブサイトの権威を高める5つの方法",
+          "titleOrig": "5 ways to increase your website authority",
+          "link": "https://www.semrush.com/blog/how-to-build-website-authority/",
+          "date": "Thu, 10 Dec 2026 22:35:00 +0000",
+          "summary": "Increase authority + relevance through tactics like internal links and topic clusters. Here’s exactly what to do."
+        },
+        {
+          "title": "キーワードの意図とは？特定して使用する方法",
+          "titleOrig": "What is keyword intent? How to identify and use it",
+          "link": "https://www.semrush.com/blog/keyword-intent/",
+          "date": "Wed, 09 Dec 2026 10:48:00 +0000",
+          "summary": "Learn what keyword search intent is, how to identify it from the full SERP and AI prompts, and how to turn intent data into content decisions."
+        },
         {
           "title": "Semrush MCPで検索需要の変化を追跡する方法",
           "titleOrig": "How to track changes in search demand with Semrush MCP",
@@ -110,20 +124,6 @@
           "link": "https://www.semrush.com/blog/for-smaller-brands-the-ai-search-opportunity-is-in-the-long-tail/",
           "date": "Thu, 03 Dec 2026 15:05:00 +0000",
           "summary": "Learn how smaller brands can improve AI visibility by focusing on specific prompts that match their strengths and business model."
-        },
-        {
-          "title": "AIの引用とメンション：違いと両方を追跡する方法",
-          "titleOrig": "AI citations vs. mentions: differences and how to track both",
-          "link": "https://www.semrush.com/blog/ai-citations-vs-mentions/",
-          "date": "Thu, 03 Dec 2026 14:54:00 +0000",
-          "summary": "AI citations vs. mentions: what each one tells you about your AI visibility, and how to track both."
-        },
-        {
-          "title": "AIの評判管理：誤ったAIの主張を訂正する",
-          "titleOrig": "AI reputation management: Correct false AI claims",
-          "link": "https://www.semrush.com/blog/ai-reputation-management/",
-          "date": "Thu, 03 Dec 2026 14:41:00 +0000",
-          "summary": "AI reputation management fixes what chatbots get wrong about your brand. 57.5% of AI users have skipped a purchase over a chatbot‘s answer."
         }
       ],
       "error": null
@@ -203,39 +203,39 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "これまでにない最高の画像モデルであるNano Banana 3を使用して、検索で画像を生成および編集しましょう。",
-          "titleOrig": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-          "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-          "date": "Tue, 08 Dec 2026 17:00:00 +0000",
-          "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+          "title": "SynthID検出ツールの最新アップデート",
+          "titleOrig": "New updates to SynthID Detector",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "date": "Thu, 10 Dec 2026 17:00:00 +0000",
+          "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
         },
         {
-          "title": "GoogleアナリティクスのAsk Advisorで、2027年の計画を立てる前に2026年にうまくいったことを確認しましょう。",
-          "titleOrig": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-          "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-          "date": "Tue, 08 Dec 2026 17:00:00 +0000",
-          "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
+          "title": "Playgroundは、世界中のより多くの国と言語に拡大しています。",
+          "titleOrig": "Playground is expanding to more countries and languages around the world.",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+          "date": "Thu, 10 Dec 2026 17:00:00 +0000",
+          "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
         },
         {
-          "title": "GoogleとKaggleの新しいAI評価集中コースに参加しましょう",
-          "titleOrig": "Join Google and Kaggle’s new AI Evaluation Intensive",
-          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-          "date": "Mon, 07 Dec 2026 18:00:00 +0000",
-          "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+          "title": "Search Liveは、音声会話に新しいビジュアル応答を追加します。",
+          "titleOrig": "Search Live adds new visual responses for your voice conversations.",
+          "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+          "date": "Thu, 10 Dec 2026 17:00:00 +0000",
+          "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
         },
         {
-          "title": "Gemini APIに会話中の指示を導入",
-          "titleOrig": "Introducing mid-conversation instructions in the Gemini API",
-          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-          "date": "Thu, 03 Dec 2026 18:00:00 +0000",
-          "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache."
+          "title": "米国農家を支援するためのファームビューローとの連携",
+          "titleOrig": "Our work with the Farm Bureau to support U.S. farmers",
+          "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+          "date": "Thu, 10 Dec 2026 16:00:00 +0000",
+          "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
         },
         {
-          "title": "2026年11月に発表した最新のAI関連ニュース",
-          "titleOrig": "The latest AI news we announced in November 2026",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-          "date": "Thu, 03 Dec 2026 17:00:00 +0000",
-          "summary": "Here are Google’s latest AI updates from November 2026"
+          "title": "対象となるコーディングエージェントでGoogle AI Ultraプランをお試しください",
+          "titleOrig": "Try your Google AI Ultra plan in eligible coding agents",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "date": "Wed, 09 Dec 2026 22:30:00 +0000",
+          "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
         }
       ],
       "error": null
@@ -338,6 +338,20 @@
       "feedUrl": "https://obsidian.md/changelog.xml",
       "items": [
         {
+          "title": "Obsidian 1.16.1モバイル（早期アクセス）",
+          "titleOrig": "Obsidian 1.16.1 Mobile (Early access)",
+          "link": "https://obsidian.md/changelog/2026-12-09-mobile-v1.16.1/",
+          "date": "2026-12-09T00:00:00.000Z",
+          "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.1. This update improves the new native interface with revamped tab switching and customization options for the navigation bar and e"
+        },
+        {
+          "title": "Obsidian 1.16.1 デスクトップ（早期アクセス）",
+          "titleOrig": "Obsidian 1.16.1 Desktop (Early access)",
+          "link": "https://obsidian.md/changelog/2026-12-09-desktop-v1.16.1/",
+          "date": "2026-12-09T00:00:00.000Z",
+          "summary": "This update reorganizes file and link menus, adds searchable file menus to the Quick switcher, and lets you switch between find and replace in a note. New Added searchable file menus to the Quick swit"
+        },
+        {
           "title": "Obsidian 1.16.0モバイル（早期アクセス）",
           "titleOrig": "Obsidian 1.16.0 Mobile (Early access)",
           "link": "https://obsidian.md/changelog/2026-12-02-mobile-v1.16.0/",
@@ -345,7 +359,7 @@
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.0. This update introduces a native mobile interface, a formatting keyboard and Markdown Gamepad, built-in scanning and drawing, and"
         },
         {
-          "title": "Obsidian 1.16.0 デスクトップ版（早期アクセス）",
+          "title": "Obsidian 1.16.0 デスクトップ（早期アクセス）",
           "titleOrig": "Obsidian 1.16.0 Desktop (Early access)",
           "link": "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/",
           "date": "2026-12-02T00:00:00.000Z",
@@ -356,20 +370,6 @@
           "titleOrig": "Obsidian 1.15.1 Mobile (Public)",
           "link": "https://obsidian.md/changelog/2026-11-12-mobile-v1.15.1/",
           "date": "2026-11-12T00:00:00.000Z",
-          "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.15.1. New Added the Web viewer core plugin. With Open external links turned on in its settings, links to web pages open in an in-app b"
-        },
-        {
-          "title": "Obsidian 1.15.1 デスクトップ版（公開）",
-          "titleOrig": "Obsidian 1.15.1 Desktop (Public)",
-          "link": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
-          "date": "2026-11-12T00:00:00.000Z",
-          "summary": "New Search Added Relevance sort option that sorts notes based on the best match for your query. Improvements Search Search and search filters in other views (e.g. Backlinks, Outline and Bookmarks) now"
-        },
-        {
-          "title": "Obsidian 1.15.1モバイル（早期アクセス）",
-          "titleOrig": "Obsidian 1.15.1 Mobile (Early access)",
-          "link": "https://obsidian.md/changelog/2026-11-03-mobile-v1.15.1/",
-          "date": "2026-11-03T00:00:00.000Z",
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.15.1. New Added the Web viewer core plugin. With Open external links turned on in its settings, links to web pages open in an in-app b"
         }
       ],
@@ -383,39 +383,39 @@
       "feedUrl": "https://github.blog/feed/",
       "items": [
         {
+          "title": "2026年5月のGitHubセキュリティインシデントに関する最新情報",
+          "titleOrig": "Update on the May 2026 GitHub security incident",
+          "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+          "date": "Thu, 10 Dec 2026 22:01:44 +0000",
+          "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on T"
+        },
+        {
+          "title": "GitHub稼働状況レポート：2026年11月",
+          "titleOrig": "GitHub availability report: November 2026",
+          "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+          "date": "Thu, 10 Dec 2026 01:36:41 +0000",
+          "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog."
+        },
+        {
+          "title": "アルゴレイブから量子コンピューティングまでのクリエイティブコーディング",
+          "titleOrig": "Creative coding from algoraves to quantum computing",
+          "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+          "date": "Wed, 09 Dec 2026 18:29:37 +0000",
+          "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appear"
+        },
+        {
+          "title": "GitHubセキュリティバグバウンティプログラム12周年",
+          "titleOrig": "12 years of the GitHub Security Bug Bounty program",
+          "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+          "date": "Wed, 09 Dec 2026 17:01:50 +0000",
+          "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished "
+        },
+        {
           "title": "gh secureで2分でリポジトリを保護",
           "titleOrig": "Secure your repository in two minutes with gh secure",
           "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
           "date": "Tue, 08 Dec 2026 20:06:26 +0000",
           "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first"
-        },
-        {
-          "title": "Copilot Fusion：コーディングエージェントの中でNo.1、コストは3分の1",
-          "titleOrig": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-          "date": "Mon, 07 Dec 2026 16:54:29 +0000",
-          "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Inde"
-        },
-        {
-          "title": "AIがより多くのコードを書くようになった場合、どのように安全に構築すればよいでしょうか？",
-          "titleOrig": "How do you build securely when AI is writing more of the code?",
-          "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-          "date": "Wed, 02 Dec 2026 18:30:34 +0000",
-          "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI i"
-        },
-        {
-          "title": "エージェントを増やし、死角を減らす：GitHub Copilotのコードレビューの内側",
-          "titleOrig": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-          "date": "Mon, 30 Nov 2026 17:30:00 +0000",
-          "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blo"
-        },
-        {
-          "title": "プライベートな脆弱性レポートがGitHubのオープンソースセキュリティを変革",
-          "titleOrig": "Private vulnerability reporting is reshaping open source security on GitHub",
-          "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-          "date": "Mon, 30 Nov 2026 16:00:00 +0000",
-          "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata,"
         }
       ],
       "error": null
