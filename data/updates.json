@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T13:59:25.005Z",
+  "fetchedAt": "2026-12-12T13:57:07.545Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -91,6 +91,13 @@
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
         {
+          "title": "Google Search Console APIにAIパフォーマンスデータが追加されました",
+          "titleOrig": "Google Search Console API adds AI performance data",
+          "link": "https://www.semrush.com/blog/search-console-api-ai-performance-data/",
+          "date": "Fri, 11 Dec 2026 15:10:00 +0000",
+          "summary": "Search Console API now has AI data back to May 18. Add it to your reports without counting clicks twice."
+        },
+        {
           "title": "ウェブサイトの権威を高める5つの方法",
           "titleOrig": "5 ways to increase your website authority",
           "link": "https://www.semrush.com/blog/how-to-build-website-authority/",
@@ -117,13 +124,6 @@
           "link": "https://www.semrush.com/blog/google-search-console-reports-ai-search-clicks/",
           "date": "Mon, 07 Dec 2026 12:03:00 +0000",
           "summary": "Search Console‘s generative AI report now breaks out clicks and CTR by page, so you can see what AI Overviews and AI Mode send you."
-        },
-        {
-          "title": "小規模ブランドにとって、AI検索の機会はロングテールにあります",
-          "titleOrig": "For smaller brands, the AI search opportunity is in the long tail",
-          "link": "https://www.semrush.com/blog/for-smaller-brands-the-ai-search-opportunity-is-in-the-long-tail/",
-          "date": "Thu, 03 Dec 2026 15:05:00 +0000",
-          "summary": "Learn how smaller brands can improve AI visibility by focusing on specific prompts that match their strengths and business model."
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "SynthID検出ツールの最新アップデート",
+          "title": "SynthID Detectorの最新アップデート",
           "titleOrig": "New updates to SynthID Detector",
           "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
           "date": "Thu, 10 Dec 2026 17:00:00 +0000",
@@ -224,7 +224,7 @@
           "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
         },
         {
-          "title": "米国農家を支援するためのファームビューローとの連携",
+          "title": "米国農家を支援するための全米農業会との連携",
           "titleOrig": "Our work with the Farm Bureau to support U.S. farmers",
           "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
           "date": "Thu, 10 Dec 2026 16:00:00 +0000",
