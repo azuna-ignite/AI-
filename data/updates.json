@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T13:57:07.545Z",
+  "fetchedAt": "2026-12-13T12:02:03.647Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -51,6 +51,12 @@
       "feedUrl": "https://ahrefs.com/blog/ja/feed/",
       "items": [
         {
+          "title": "AI は“答える前に”何を考えているのか ― 10 業界以上の思考プロセスから読み解く AI 最適化（Hakuhodo DY ONE 登 章良氏）",
+          "link": "https://ahrefs.com/ja/blog/marketing-hub-tokyo-2026-hakuhodo-dy-one/",
+          "date": "Sun, 13 Dec 2026 08:29:25 +0000",
+          "summary": "Ahrefs Mar­ket­ing Hub Tokyo, Win­ter 2026 で Hakuho­do DY ONE の登 章良氏が講演。12 業界の AI の思考ログから、業界ごとに AI が確かめる観点と、ブランドが回答から外れる 4 つの「思考の癖」と打ち手を紹介します。"
+        },
+        {
           "title": "AI 検索時代の PR 戦略：プレスリリースを AI 引用されやすい形式に変える 5 つの書き方",
           "link": "https://ahrefs.com/ja/blog/press-release-ai-citation-strategy/",
           "date": "Fri, 11 Dec 2026 03:35:44 +0000",
@@ -73,12 +79,6 @@
           "link": "https://ahrefs.com/ja/blog/interview-erik-ahrefs-japan-2026/",
           "date": "Tue, 01 Dec 2026 07:06:08 +0000",
           "summary": "日本語に訳した製品ページを用意しても、初めて訪れた人が知りたい使い方にたどり着けるとは限りません。Ahrefs の国際マーケティング・製品ローカリゼーション責任者を務めるエリックが、日本の利用者との対話から見直したのは、訳文よりも、何をどの順番で伝えるかという点でした。 2026 年 11 月 26 日に開催した Ahrefs Mar­ket­ing Hub Tokyo, Win­ter 2026"
-        },
-        {
-          "title": "AI 検索は「購買意思決定チャネル」 LANY 竹内 渓太氏が語る、成果につながる LLMO の型と実践事例",
-          "link": "https://ahrefs.com/ja/blog/marketing-hub-tokyo-2026-lany/",
-          "date": "Tue, 01 Dec 2026 06:28:57 +0000",
-          "summary": "Ahrefs Mar­ket­ing Hub Tokyo, Win­ter 2026 で LANY 竹内 渓太氏が講演。AI 検索を「購買意思決定チャネル」と捉え直す考え方、LANY 式 LLMO フレームワークの 4 ステップ、転職エージェントや広告メディアの実践事例を紹介します。"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "SynthID Detectorの最新アップデート",
+          "title": "SynthID検出ツールの最新アップデート",
           "titleOrig": "New updates to SynthID Detector",
           "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
           "date": "Thu, 10 Dec 2026 17:00:00 +0000",
@@ -224,7 +224,7 @@
           "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
         },
         {
-          "title": "米国農家を支援するための全米農業会との連携",
+          "title": "米国農家を支援するための全米農業会議との連携",
           "titleOrig": "Our work with the Farm Bureau to support U.S. farmers",
           "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
           "date": "Thu, 10 Dec 2026 16:00:00 +0000",
@@ -359,7 +359,7 @@
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.0. This update introduces a native mobile interface, a formatting keyboard and Markdown Gamepad, built-in scanning and drawing, and"
         },
         {
-          "title": "Obsidian 1.16.0 デスクトップ（早期アクセス）",
+          "title": "Obsidian 1.16.0 デスクトップ版（早期アクセス）",
           "titleOrig": "Obsidian 1.16.0 Desktop (Early access)",
           "link": "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/",
           "date": "2026-12-02T00:00:00.000Z",
