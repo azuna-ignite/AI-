@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T12:02:03.647Z",
+  "fetchedAt": "2026-12-14T12:52:45.855Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -10,6 +10,12 @@
       "handle": "@mieruca-channel",
       "feedUrl": "",
       "items": [
+        {
+          "title": "Googleのスパムアップデート、昨年1回から今年5回に急増。AI生成スパムにAIで対抗｜SEO Weekly Update",
+          "link": "https://www.youtube.com/watch?v=-HRflrCsvXc",
+          "date": "2026-12-13T22:30:32.000Z",
+          "summary": ""
+        },
         {
           "title": "AIO（AI検索最適化）とは？SEOとの違い、AIO対策のやり方と効果測定",
           "link": "https://www.youtube.com/watch?v=xJIkQ-3gETo",
@@ -32,12 +38,6 @@
           "title": "【AIO対策】AI検索で自社を正しく伝えるには？会社・サービス・事例をつなぐ情報設計",
           "link": "https://www.youtube.com/watch?v=6VGKj6CcroQ",
           "date": "2026-12-01T23:00:12.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Googleが12月コア アップデートを事前予告。12月後半〜年またぎで大きく動く可能性｜SEO Weekly Update",
-          "link": "https://www.youtube.com/watch?v=TLahfcknAL4",
-          "date": "2026-11-29T22:30:30.000Z",
           "summary": ""
         }
       ],
@@ -91,6 +91,27 @@
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
         {
+          "title": "エンティティベースのGEO戦略：AIにブランドを認識させる",
+          "titleOrig": "Entity-based GEO strategy: Get AI to recognize your brand",
+          "link": "https://www.semrush.com/blog/entity-based-geo-strategy/",
+          "date": "Mon, 14 Dec 2026 11:37:00 +0000",
+          "summary": "Build an entity-based GEO strategy: run five tests to see what AI knows about your brand, then fix the gaps with these seven strategies."
+        },
+        {
+          "title": "複数国におけるAI可視化モニタリング：4段階ガイド",
+          "titleOrig": "Multi-country AI visibility monitoring: A 4-step guide",
+          "link": "https://www.semrush.com/blog/multi-country-ai-visibility/",
+          "date": "Mon, 14 Dec 2026 11:23:00 +0000",
+          "summary": "Set up multi-country AI visibility monitoring in four steps: set fair comparison rules, build local prompts, and find market-specific opportunities."
+        },
+        {
+          "title": "AI検索のためのYouTube：動画が引用される方法",
+          "titleOrig": "YouTube for AI search: How to get your videos cited",
+          "link": "https://www.semrush.com/blog/youtube-for-ai-search/",
+          "date": "Mon, 14 Dec 2026 09:41:00 +0000",
+          "summary": "YouTube is one of the most-cited sources in AI answers. Learn how to optimize your videos for AI visibility."
+        },
+        {
           "title": "Google Search Console APIにAIパフォーマンスデータが追加されました",
           "titleOrig": "Google Search Console API adds AI performance data",
           "link": "https://www.semrush.com/blog/search-console-api-ai-performance-data/",
@@ -103,27 +124,6 @@
           "link": "https://www.semrush.com/blog/how-to-build-website-authority/",
           "date": "Thu, 10 Dec 2026 22:35:00 +0000",
           "summary": "Increase authority + relevance through tactics like internal links and topic clusters. Here’s exactly what to do."
-        },
-        {
-          "title": "キーワードの意図とは？特定して使用する方法",
-          "titleOrig": "What is keyword intent? How to identify and use it",
-          "link": "https://www.semrush.com/blog/keyword-intent/",
-          "date": "Wed, 09 Dec 2026 10:48:00 +0000",
-          "summary": "Learn what keyword search intent is, how to identify it from the full SERP and AI prompts, and how to turn intent data into content decisions."
-        },
-        {
-          "title": "Semrush MCPで検索需要の変化を追跡する方法",
-          "titleOrig": "How to track changes in search demand with Semrush MCP",
-          "link": "https://www.semrush.com/blog/track-changes-in-search-demand/",
-          "date": "Tue, 08 Dec 2026 10:13:00 +0000",
-          "summary": "Track changes in search demand with eight Semrush MCP prompts that turn rising and falling topics into a week-by-week publishing plan."
-        },
-        {
-          "title": "Google Search ConsoleがAI検索のクリック数をレポートするようになりました",
-          "titleOrig": "Google Search Console now reports AI search clicks",
-          "link": "https://www.semrush.com/blog/google-search-console-reports-ai-search-clicks/",
-          "date": "Mon, 07 Dec 2026 12:03:00 +0000",
-          "summary": "Search Console‘s generative AI report now breaks out clicks and CTR by page, so you can see what AI Overviews and AI Mode send you."
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "SynthID検出ツールの最新アップデート",
+          "title": "SynthID Detectorの最新アップデート",
           "titleOrig": "New updates to SynthID Detector",
           "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
           "date": "Thu, 10 Dec 2026 17:00:00 +0000",
@@ -217,14 +217,14 @@
           "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
         },
         {
-          "title": "Search Liveは、音声会話に新しいビジュアル応答を追加します。",
+          "title": "Search Liveは、音声会話に新しい視覚的応答を追加します。",
           "titleOrig": "Search Live adds new visual responses for your voice conversations.",
           "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
           "date": "Thu, 10 Dec 2026 17:00:00 +0000",
           "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
         },
         {
-          "title": "米国農家を支援するための全米農業会議との連携",
+          "title": "米国農家を支援するための全米農業会議所との連携",
           "titleOrig": "Our work with the Farm Bureau to support U.S. farmers",
           "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
           "date": "Thu, 10 Dec 2026 16:00:00 +0000",
@@ -359,7 +359,7 @@
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.0. This update introduces a native mobile interface, a formatting keyboard and Markdown Gamepad, built-in scanning and drawing, and"
         },
         {
-          "title": "Obsidian 1.16.0 デスクトップ版（早期アクセス）",
+          "title": "Obsidian 1.16.0 デスクトップ（早期アクセス）",
           "titleOrig": "Obsidian 1.16.0 Desktop (Early access)",
           "link": "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/",
           "date": "2026-12-02T00:00:00.000Z",
