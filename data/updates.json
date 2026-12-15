@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T12:52:45.855Z",
+  "fetchedAt": "2026-12-15T18:43:28.861Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -35,7 +35,7 @@
           "summary": ""
         },
         {
-          "title": "【AIO対策】AI検索で自社を正しく伝えるには？会社・サービス・事例をつなぐ情報設計",
+          "title": "AI検索で自社を正しく伝えるAIO対策｜会社・サービス・事例をつなぐ情報設計",
           "link": "https://www.youtube.com/watch?v=6VGKj6CcroQ",
           "date": "2026-12-01T23:00:12.000Z",
           "summary": ""
@@ -91,6 +91,27 @@
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
         {
+          "title": "Googleが2026年12月のスパムアップデートを完了",
+          "titleOrig": "Google completes December 2026 spam update",
+          "link": "https://www.semrush.com/blog/google-spam-update-december-2026/",
+          "date": "Tue, 15 Dec 2026 10:09:00 +0000",
+          "summary": "Check whether the December 2026 spam update moved your rankings before the core update starts."
+        },
+        {
+          "title": "Semrushで5つのステップでGEOの成功を測定する方法",
+          "titleOrig": "How to measure GEO success in 5 steps with Semrush",
+          "link": "https://www.semrush.com/blog/measure-content-change-ai-visibility/",
+          "date": "Mon, 14 Dec 2026 16:40:00 +0000",
+          "summary": "Find out if a content update improved your AI visibility. Set a baseline, track page citations and brand mentions, and interpret the results."
+        },
+        {
+          "title": "SemrushでエンタープライズSEO監査を実施する方法",
+          "titleOrig": "How to do an enterprise SEO audit with Semrush",
+          "link": "https://www.semrush.com/blog/enterprise-seo-audit-with-semrush/",
+          "date": "Mon, 14 Dec 2026 16:15:00 +0000",
+          "summary": "A 10-step enterprise SEO audit with Semrush: choose your crawler, build segments, find template-level issues, prioritize fixes, and monitor them."
+        },
+        {
           "title": "エンティティベースのGEO戦略：AIにブランドを認識させる",
           "titleOrig": "Entity-based GEO strategy: Get AI to recognize your brand",
           "link": "https://www.semrush.com/blog/entity-based-geo-strategy/",
@@ -98,32 +119,11 @@
           "summary": "Build an entity-based GEO strategy: run five tests to see what AI knows about your brand, then fix the gaps with these seven strategies."
         },
         {
-          "title": "複数国におけるAI可視化モニタリング：4段階ガイド",
+          "title": "複数国におけるAI可視化モニタリング：4ステップガイド",
           "titleOrig": "Multi-country AI visibility monitoring: A 4-step guide",
           "link": "https://www.semrush.com/blog/multi-country-ai-visibility/",
           "date": "Mon, 14 Dec 2026 11:23:00 +0000",
           "summary": "Set up multi-country AI visibility monitoring in four steps: set fair comparison rules, build local prompts, and find market-specific opportunities."
-        },
-        {
-          "title": "AI検索のためのYouTube：動画が引用される方法",
-          "titleOrig": "YouTube for AI search: How to get your videos cited",
-          "link": "https://www.semrush.com/blog/youtube-for-ai-search/",
-          "date": "Mon, 14 Dec 2026 09:41:00 +0000",
-          "summary": "YouTube is one of the most-cited sources in AI answers. Learn how to optimize your videos for AI visibility."
-        },
-        {
-          "title": "Google Search Console APIにAIパフォーマンスデータが追加されました",
-          "titleOrig": "Google Search Console API adds AI performance data",
-          "link": "https://www.semrush.com/blog/search-console-api-ai-performance-data/",
-          "date": "Fri, 11 Dec 2026 15:10:00 +0000",
-          "summary": "Search Console API now has AI data back to May 18. Add it to your reports without counting clicks twice."
-        },
-        {
-          "title": "ウェブサイトの権威を高める5つの方法",
-          "titleOrig": "5 ways to increase your website authority",
-          "link": "https://www.semrush.com/blog/how-to-build-website-authority/",
-          "date": "Thu, 10 Dec 2026 22:35:00 +0000",
-          "summary": "Increase authority + relevance through tactics like internal links and topic clusters. Here’s exactly what to do."
         }
       ],
       "error": null
@@ -203,39 +203,39 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "SynthID Detectorの最新アップデート",
+          "title": "Google Flowでさらに役立つクリエイティブエージェント",
+          "titleOrig": "A more helpful creative agent in Google Flow",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "date": "Tue, 15 Dec 2026 18:00:00 +0000",
+          "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
+        },
+        {
+          "title": "Gemini 4が科学者の研究を加速させるのにどのように役立っているか",
+          "titleOrig": "How Gemini 4 is helping scientists accelerate their research",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "date": "Tue, 15 Dec 2026 17:30:00 +0000",
+          "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
+        },
+        {
+          "title": "最新データによると、科学者は実際にどのようにAIを活用しているのでしょうか？",
+          "titleOrig": "How scientists really use AI, according to new data",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "date": "Tue, 15 Dec 2026 15:00:00 +0000",
+          "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions."
+        },
+        {
+          "title": "6,000万件のAIインタラクションから学んだ3つのこと",
+          "titleOrig": "3 things we learned from 60 million AI interactions",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "date": "Tue, 15 Dec 2026 14:00:00 +0000",
+          "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows."
+        },
+        {
+          "title": "SynthID検出ツールの最新アップデート",
           "titleOrig": "New updates to SynthID Detector",
           "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
           "date": "Thu, 10 Dec 2026 17:00:00 +0000",
           "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
-        },
-        {
-          "title": "Playgroundは、世界中のより多くの国と言語に拡大しています。",
-          "titleOrig": "Playground is expanding to more countries and languages around the world.",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-          "date": "Thu, 10 Dec 2026 17:00:00 +0000",
-          "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
-        },
-        {
-          "title": "Search Liveは、音声会話に新しい視覚的応答を追加します。",
-          "titleOrig": "Search Live adds new visual responses for your voice conversations.",
-          "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-          "date": "Thu, 10 Dec 2026 17:00:00 +0000",
-          "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
-        },
-        {
-          "title": "米国農家を支援するための全米農業会議所との連携",
-          "titleOrig": "Our work with the Farm Bureau to support U.S. farmers",
-          "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-          "date": "Thu, 10 Dec 2026 16:00:00 +0000",
-          "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
-        },
-        {
-          "title": "対象となるコーディングエージェントでGoogle AI Ultraプランをお試しください",
-          "titleOrig": "Try your Google AI Ultra plan in eligible coding agents",
-          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-          "date": "Wed, 09 Dec 2026 22:30:00 +0000",
-          "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
         }
       ],
       "error": null
@@ -293,6 +293,13 @@
       "feedUrl": "https://wordpress.org/news/feed/",
       "items": [
         {
+          "title": "WordCamp India 2027がアーメダバードで開催されます",
+          "titleOrig": "WordCamp India 2027 is Coming to Ahmedabad",
+          "link": "https://wordpress.org/news/2026/12/wc-india-coming-to-ahmedabad/",
+          "date": "Tue, 15 Dec 2026 16:56:21 +0000",
+          "summary": "Kem Cho, WordPress Community! Ahmedabad, Gujarat, will host WordCamp India 2027, marking the very first edition of WordCamp India as a flagship event. The local team is planning for November 2027. Fir"
+        },
+        {
           "title": "WordPress 7.2「Vince」",
           "titleOrig": "WordPress 7.2 “Vince”",
           "link": "https://wordpress.org/news/2026/12/vince/",
@@ -319,13 +326,6 @@
           "link": "https://wordpress.org/news/2026/11/7-2-release-celebration/",
           "date": "Mon, 23 Nov 2026 19:06:10 +0000",
           "summary": "On December 8, 2026, at 16:00 UTC, contributors to WordPress 7.2 will livestream the release, and you’re invited. Expect demos of what’s new and time to hear from the contributors themselves. Anyone c"
-        },
-        {
-          "title": "2026年第3四半期のグローバルパートナー",
-          "titleOrig": "Global Partners Across the Third Quarter of the 2026",
-          "link": "https://wordpress.org/news/2026/11/global-partners-third-quarter-2026/",
-          "date": "Fri, 20 Nov 2026 17:17:24 +0000",
-          "summary": "From July through September 2026, the WordPress Community organized 39 events with the financial support of the project’s five Global Partners: Jetpack, WordPress.com, WooCommerce, Bluehost, and Hosti"
         }
       ],
       "error": null
@@ -359,7 +359,7 @@
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.0. This update introduces a native mobile interface, a formatting keyboard and Markdown Gamepad, built-in scanning and drawing, and"
         },
         {
-          "title": "Obsidian 1.16.0 デスクトップ（早期アクセス）",
+          "title": "Obsidian 1.16.0 デスクトップ版（早期アクセス）",
           "titleOrig": "Obsidian 1.16.0 Desktop (Early access)",
           "link": "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/",
           "date": "2026-12-02T00:00:00.000Z",
@@ -383,6 +383,13 @@
       "feedUrl": "https://github.blog/feed/",
       "items": [
         {
+          "title": "GitHub Copilot Fusionがコーディングエージェントのタスクでエネルギーを節約する方法",
+          "titleOrig": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+          "date": "Tue, 15 Dec 2026 16:00:00 +0000",
+          "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save e"
+        },
+        {
           "title": "2026年5月のGitHubセキュリティインシデントに関する最新情報",
           "titleOrig": "Update on the May 2026 GitHub security incident",
           "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
@@ -404,18 +411,11 @@
           "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appear"
         },
         {
-          "title": "GitHubセキュリティバグバウンティプログラム12周年",
+          "title": "GitHubセキュリティバグ報奨金プログラム12周年",
           "titleOrig": "12 years of the GitHub Security Bug Bounty program",
           "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
           "date": "Wed, 09 Dec 2026 17:01:50 +0000",
           "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished "
-        },
-        {
-          "title": "gh secureで2分でリポジトリを保護",
-          "titleOrig": "Secure your repository in two minutes with gh secure",
-          "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-          "date": "Tue, 08 Dec 2026 20:06:26 +0000",
-          "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first"
         }
       ],
       "error": null
