@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T18:43:28.861Z",
+  "fetchedAt": "2026-12-16T11:14:26.956Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -10,6 +10,12 @@
       "handle": "@mieruca-channel",
       "feedUrl": "",
       "items": [
+        {
+          "title": "AIO対策で何を確認すべき？AI検索で自社の説明が実態とズレた3社の事例",
+          "link": "https://www.youtube.com/watch?v=QAdmwAchws4",
+          "date": "2026-12-15T23:00:13.000Z",
+          "summary": ""
+        },
         {
           "title": "Googleのスパムアップデート、昨年1回から今年5回に急増。AI生成スパムにAIで対抗｜SEO Weekly Update",
           "link": "https://www.youtube.com/watch?v=-HRflrCsvXc",
@@ -32,12 +38,6 @@
           "title": "AI Overviews・AI モードのクリック数・CTRが解禁！Googleサーチコンソール4つの新機能｜SEO Weekly Update",
           "link": "https://www.youtube.com/watch?v=k_d9XXJ0oM8",
           "date": "2026-12-06T22:30:28.000Z",
-          "summary": ""
-        },
-        {
-          "title": "AI検索で自社を正しく伝えるAIO対策｜会社・サービス・事例をつなぐ情報設計",
-          "link": "https://www.youtube.com/watch?v=6VGKj6CcroQ",
-          "date": "2026-12-01T23:00:12.000Z",
           "summary": ""
         }
       ],
@@ -119,7 +119,7 @@
           "summary": "Build an entity-based GEO strategy: run five tests to see what AI knows about your brand, then fix the gaps with these seven strategies."
         },
         {
-          "title": "複数国におけるAI可視化モニタリング：4ステップガイド",
+          "title": "複数国におけるAI可視化モニタリング：4段階ガイド",
           "titleOrig": "Multi-country AI visibility monitoring: A 4-step guide",
           "link": "https://www.semrush.com/blog/multi-country-ai-visibility/",
           "date": "Mon, 14 Dec 2026 11:23:00 +0000",
@@ -203,7 +203,7 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "Google Flowでさらに役立つクリエイティブエージェント",
+          "title": "Google Flowのより役立つクリエイティブエージェント",
           "titleOrig": "A more helpful creative agent in Google Flow",
           "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
           "date": "Tue, 15 Dec 2026 18:00:00 +0000",
@@ -231,7 +231,7 @@
           "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows."
         },
         {
-          "title": "SynthID検出ツールの最新アップデート",
+          "title": "SynthID Detectorの最新アップデート",
           "titleOrig": "New updates to SynthID Detector",
           "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
           "date": "Thu, 10 Dec 2026 17:00:00 +0000",
@@ -359,7 +359,7 @@
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.0. This update introduces a native mobile interface, a formatting keyboard and Markdown Gamepad, built-in scanning and drawing, and"
         },
         {
-          "title": "Obsidian 1.16.0 デスクトップ版（早期アクセス）",
+          "title": "Obsidian 1.16.0 デスクトップ（早期アクセス）",
           "titleOrig": "Obsidian 1.16.0 Desktop (Early access)",
           "link": "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/",
           "date": "2026-12-02T00:00:00.000Z",
@@ -411,7 +411,7 @@
           "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appear"
         },
         {
-          "title": "GitHubセキュリティバグ報奨金プログラム12周年",
+          "title": "GitHubセキュリティバグバウンティプログラム12周年",
           "titleOrig": "12 years of the GitHub Security Bug Bounty program",
           "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
           "date": "Wed, 09 Dec 2026 17:01:50 +0000",
