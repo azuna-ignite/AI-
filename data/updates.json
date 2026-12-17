@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T11:14:26.956Z",
+  "fetchedAt": "2026-12-17T04:56:47.118Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -9,39 +9,8 @@
       "type": "youtube",
       "handle": "@mieruca-channel",
       "feedUrl": "",
-      "items": [
-        {
-          "title": "AIO対策で何を確認すべき？AI検索で自社の説明が実態とズレた3社の事例",
-          "link": "https://www.youtube.com/watch?v=QAdmwAchws4",
-          "date": "2026-12-15T23:00:13.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Googleのスパムアップデート、昨年1回から今年5回に急増。AI生成スパムにAIで対抗｜SEO Weekly Update",
-          "link": "https://www.youtube.com/watch?v=-HRflrCsvXc",
-          "date": "2026-12-13T22:30:32.000Z",
-          "summary": ""
-        },
-        {
-          "title": "AIO（AI検索最適化）とは？SEOとの違い、AIO対策のやり方と効果測定",
-          "link": "https://www.youtube.com/watch?v=xJIkQ-3gETo",
-          "date": "2026-12-10T23:00:03.000Z",
-          "summary": ""
-        },
-        {
-          "title": "構造化データとは？SEO効果・リッチリザルト・AI検索との関係まで徹底解説",
-          "link": "https://www.youtube.com/watch?v=mB69c8fEUfI",
-          "date": "2026-12-08T23:00:31.000Z",
-          "summary": ""
-        },
-        {
-          "title": "AI Overviews・AI モードのクリック数・CTRが解禁！Googleサーチコンソール4つの新機能｜SEO Weekly Update",
-          "link": "https://www.youtube.com/watch?v=k_d9XXJ0oM8",
-          "date": "2026-12-06T22:30:28.000Z",
-          "summary": ""
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "Status code 503"
     },
     {
       "tool": "Ahrefs",
@@ -50,6 +19,12 @@
       "sourceType": "tool",
       "feedUrl": "https://ahrefs.com/blog/ja/feed/",
       "items": [
+        {
+          "title": "AI 検索の可視性ツールおすすめ 8選【2027年版】｜AI 検索順位チェックツールをプロンプト単価・主要機能で比較",
+          "link": "https://ahrefs.com/ja/blog/ai-rank-tracking/",
+          "date": "Thu, 17 Dec 2026 03:33:53 +0000",
+          "summary": "AI rank track­ing tools を 8 つ比較。ChatGPT・Gemini・Google AI Overviews での自社ブランドの言及や順位を追跡できるツールを、月額料金とプロンプト単価（$0.60〜$1.98）、対応 AI プラットフォームで整理します。"
+        },
         {
           "title": "AI は“答える前に”何を考えているのか ― 10 業界以上の思考プロセスから読み解く AI 最適化（Hakuhodo DY ONE 登 章良氏）",
           "link": "https://ahrefs.com/ja/blog/marketing-hub-tokyo-2026-hakuhodo-dy-one/",
@@ -73,12 +48,6 @@
           "link": "https://ahrefs.com/ja/blog/ai-overviews-international/",
           "date": "Wed, 02 Dec 2026 08:26:32 +0000",
           "summary": "「AI による概要」が表示される割合を国別に比較。Ahrefs Brand Radar の 2 億 1,700 万クエリ分析では、日本は 51.8% で 2 位、米国は 44.6% で 15 位。上位 50 カ国のカバー率ランキングを掲載しています。"
-        },
-        {
-          "title": "日本の利用者は、どこで Ahrefs を知り、どう使い始めるのか。国際マーケティング責任者のエリックに聞く",
-          "link": "https://ahrefs.com/ja/blog/interview-erik-ahrefs-japan-2026/",
-          "date": "Tue, 01 Dec 2026 07:06:08 +0000",
-          "summary": "日本語に訳した製品ページを用意しても、初めて訪れた人が知りたい使い方にたどり着けるとは限りません。Ahrefs の国際マーケティング・製品ローカリゼーション責任者を務めるエリックが、日本の利用者との対話から見直したのは、訳文よりも、何をどの順番で伝えるかという点でした。 2026 年 11 月 26 日に開催した Ahrefs Mar­ket­ing Hub Tokyo, Win­ter 2026"
         }
       ],
       "error": null
@@ -119,7 +88,7 @@
           "summary": "Build an entity-based GEO strategy: run five tests to see what AI knows about your brand, then fix the gaps with these seven strategies."
         },
         {
-          "title": "複数国におけるAI可視化モニタリング：4段階ガイド",
+          "title": "複数国におけるAIの可視性モニタリング：4段階ガイド",
           "titleOrig": "Multi-country AI visibility monitoring: A 4-step guide",
           "link": "https://www.semrush.com/blog/multi-country-ai-visibility/",
           "date": "Mon, 14 Dec 2026 11:23:00 +0000",
@@ -203,6 +172,13 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
+          "title": "Gemini Titaniumで最先端のサイバーディフェンスを推進",
+          "titleOrig": "Advancing frontier cyber defense with Gemini Titanium",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "date": "Wed, 16 Dec 2026 16:00:00 +0000",
+          "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+        },
+        {
           "title": "Google Flowのより役立つクリエイティブエージェント",
           "titleOrig": "A more helpful creative agent in Google Flow",
           "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -229,13 +205,6 @@
           "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
           "date": "Tue, 15 Dec 2026 14:00:00 +0000",
           "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows."
-        },
-        {
-          "title": "SynthID Detectorの最新アップデート",
-          "titleOrig": "New updates to SynthID Detector",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-          "date": "Thu, 10 Dec 2026 17:00:00 +0000",
-          "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
         }
       ],
       "error": null
@@ -293,6 +262,13 @@
       "feedUrl": "https://wordpress.org/news/feed/",
       "items": [
         {
+          "title": "WordPressスキークラブコレクションが利用可能になりました",
+          "titleOrig": "The WordPress Ski Club Collection Is Now Available",
+          "link": "https://wordpress.org/news/2026/12/wp-ski-club-collection/",
+          "date": "Wed, 16 Dec 2026 15:17:16 +0000",
+          "summary": "The new WordPress Ski Club collection is available at WordPress Mercantile. Enjoy free shipping on orders over $50 USD through Sunday, December 20, 2026, wherever we ship. It’s been a year of building"
+        },
+        {
           "title": "WordCamp India 2027がアーメダバードで開催されます",
           "titleOrig": "WordCamp India 2027 is Coming to Ahmedabad",
           "link": "https://wordpress.org/news/2026/12/wc-india-coming-to-ahmedabad/",
@@ -319,13 +295,6 @@
           "link": "https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-3/",
           "date": "Tue, 24 Nov 2026 15:53:15 +0000",
           "summary": "Release Candidate 3 (“RC3”) for WordPress 7.2 is ready for download and testing! This version of the WordPress software is still under development. Please do not install, run, or test this version of "
-        },
-        {
-          "title": "WordPress 7.2リリース記念ライブストリームに参加しましょう",
-          "titleOrig": "Join the WordPress 7.2 Release Celebration Livestream",
-          "link": "https://wordpress.org/news/2026/11/7-2-release-celebration/",
-          "date": "Mon, 23 Nov 2026 19:06:10 +0000",
-          "summary": "On December 8, 2026, at 16:00 UTC, contributors to WordPress 7.2 will livestream the release, and you’re invited. Expect demos of what’s new and time to hear from the contributors themselves. Anyone c"
         }
       ],
       "error": null
@@ -383,6 +352,13 @@
       "feedUrl": "https://github.blog/feed/",
       "items": [
         {
+          "title": "GitHub Copilotをより効果的に活用するためのEvalsの使い方",
+          "titleOrig": "How to use evals to make GitHub Copilot more effective",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+          "date": "Wed, 16 Dec 2026 17:31:44 +0000",
+          "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog."
+        },
+        {
           "title": "GitHub Copilot Fusionがコーディングエージェントのタスクでエネルギーを節約する方法",
           "titleOrig": "How GitHub Copilot Fusion can save energy on coding agent tasks",
           "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
@@ -409,13 +385,6 @@
           "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
           "date": "Wed, 09 Dec 2026 18:29:37 +0000",
           "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appear"
-        },
-        {
-          "title": "GitHubセキュリティバグバウンティプログラム12周年",
-          "titleOrig": "12 years of the GitHub Security Bug Bounty program",
-          "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-          "date": "Wed, 09 Dec 2026 17:01:50 +0000",
-          "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished "
         }
       ],
       "error": null
