@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T04:18:54.708Z",
+  "fetchedAt": "2026-12-19T04:13:50.976Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -91,14 +91,14 @@
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
         {
-          "title": "AIブランド認知度レポートを作成する [+テンプレート]",
+          "title": "AIブランド認知度レポートを作成する [+ テンプレート]",
           "titleOrig": "Create an AI Brand Visibility Report [+ Template]",
           "link": "https://www.semrush.com/blog/create-ai-seo-search-marketing-report/",
           "date": "Thu, 17 Dec 2026 10:24:00 +0000",
           "summary": "Pair AI share of voice, citations, and sentiment with GA4 conversions in one report leadership can act on. Free template and Semrush steps included."
         },
         {
-          "title": "アンサーエンジン最適化とは何か（およびその方法）",
+          "title": "回答エンジン最適化とは何か（およびその実施方法）",
           "titleOrig": "What is answer engine optimization (and how to do it)",
           "link": "https://www.semrush.com/blog/answer-engine-optimization/",
           "date": "Thu, 17 Dec 2026 09:59:00 +0000",
@@ -203,7 +203,14 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "EmbeddingGemma for Biomedicineのご紹介",
+          "title": "Googleの2026年振り返り：エージェント時代の研究における画期的な進展",
+          "titleOrig": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "date": "Fri, 18 Dec 2026 16:00:00 +0000",
+          "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+        },
+        {
+          "title": "バイオメディシン向けEmbeddingGemmaのご紹介",
           "titleOrig": "Introducing EmbeddingGemma for Biomedicine",
           "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
           "date": "Thu, 17 Dec 2026 17:00:00 +0000",
@@ -229,13 +236,6 @@
           "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
           "date": "Wed, 16 Dec 2026 16:00:00 +0000",
           "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
-        },
-        {
-          "title": "Google Flowのより役立つクリエイティブエージェント",
-          "titleOrig": "A more helpful creative agent in Google Flow",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-          "date": "Tue, 15 Dec 2026 18:00:00 +0000",
-          "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
         }
       ],
       "error": null
@@ -293,7 +293,7 @@
       "feedUrl": "https://wordpress.org/news/feed/",
       "items": [
         {
-          "title": "WordPressブラウザー拡張機能がFirefoxで利用可能になりました",
+          "title": "WordPressブラウザ拡張機能がFirefoxで利用可能になりました",
           "titleOrig": "WordPress Browser Extension Now Available for Firefox",
           "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox/",
           "date": "Thu, 17 Dec 2026 17:11:19 +0000",
@@ -383,6 +383,13 @@
       "feedUrl": "https://github.blog/feed/",
       "items": [
         {
+          "title": "Code ScanningにカスタムCodeQLクエリを追加する",
+          "titleOrig": "Adding custom CodeQL queries to Code Scanning",
+          "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+          "date": "Fri, 18 Dec 2026 16:00:00 +0000",
+          "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog."
+        },
+        {
           "title": "GitHub Copilot Fusionがモデルを選択する方法と、GitHub Copilot Dayで寄せられたその他の質問",
           "titleOrig": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
           "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
@@ -390,7 +397,7 @@
           "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub"
         },
         {
-          "title": "GitHub Copilotをより効果的に活用するためのEvalsの使い方",
+          "title": "GitHub Copilotをより効果的に活用するためにEvalsを使用する方法",
           "titleOrig": "How to use evals to make GitHub Copilot more effective",
           "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
           "date": "Wed, 16 Dec 2026 17:31:44 +0000",
@@ -409,13 +416,6 @@
           "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
           "date": "Thu, 10 Dec 2026 22:01:44 +0000",
           "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on T"
-        },
-        {
-          "title": "GitHub稼働状況レポート：2026年11月",
-          "titleOrig": "GitHub availability report: November 2026",
-          "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-          "date": "Thu, 10 Dec 2026 01:36:41 +0000",
-          "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog."
         }
       ],
       "error": null
