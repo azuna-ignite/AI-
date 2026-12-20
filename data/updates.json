@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T04:13:50.976Z",
+  "fetchedAt": "2026-12-20T03:57:26.009Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -98,7 +98,7 @@
           "summary": "Pair AI share of voice, citations, and sentiment with GA4 conversions in one report leadership can act on. Free template and Semrush steps included."
         },
         {
-          "title": "回答エンジン最適化とは何か（およびその実施方法）",
+          "title": "アンサーエンジン最適化とは何か（およびその方法）",
           "titleOrig": "What is answer engine optimization (and how to do it)",
           "link": "https://www.semrush.com/blog/answer-engine-optimization/",
           "date": "Thu, 17 Dec 2026 09:59:00 +0000",
@@ -154,34 +154,34 @@
       "feedUrl": "https://rakkokeyword.com/techo/feed/",
       "items": [
         {
+          "title": "SEOライティングのコツは？検索上位を取る書き方の手順",
+          "link": "https://rakkokeyword.com/techo/seo-writing-tips-ranking-steps/",
+          "date": "Sat, 19 Dec 2026 09:51:48 +0000",
+          "summary": "SEOライティングは、正しい手順と基本ルールを押さえれば、初心者でも再現性のある形で身につけられます。 特別な文才は必要なく、「読者の疑問を調べる→構成を作る→ルールに沿って書く→公開後に直す」という流れを守ることが上位 ..."
+        },
+        {
+          "title": "SEO内部対策のやり方と優先すべきチェック項目",
+          "link": "https://rakkokeyword.com/techo/on-page-seo-checklist-priorities/",
+          "date": "Sat, 19 Dec 2026 08:59:08 +0000",
+          "summary": "記事を追加しても順位が伸びないときは、サイト内部の設定や構造が原因になっている場合があります。 SEO内部対策は、項目を一覧にして優先度の高いものから確認すれば、エンジニアでなくても進められます。 この記事では、自サイト ..."
+        },
+        {
+          "title": "LLMO対策のやり方とは？AIOとの違いと優先すべき施策",
+          "link": "https://rakkokeyword.com/techo/llmo-strategies-vs-aio-differences/",
+          "date": "Sat, 19 Dec 2026 08:14:56 +0000",
+          "summary": "LLMO対策は、AIに実際に聞かれている質問を集めて、その質問に自社が答えられる状態を作ることから始めれば、少ない工数でも的を外さずに進められます。 サイトの裏側の設定を整えるような技術的な施策から入るより、質問を起点に ..."
+        },
+        {
+          "title": "Xアナリティクスの見方は？伸びる投稿を見つける分析のコツ",
+          "link": "https://rakkokeyword.com/techo/x-analytics-analysis-tips/",
+          "date": "Sat, 19 Dec 2026 07:49:11 +0000",
+          "summary": "Xアナリティクスは、アカウント全体の分析画面を使うならXプレミアムへの加入が必要です。 ただし無料のアカウントでも、自分のポスト1件ごとの数値は確認できます。 この記事では、X（旧Twitter）の運用を任されたばかりの ..."
+        },
+        {
           "title": "記事のリサーチ方法は？執筆前に需要と切り口をつかむ手順",
           "link": "https://rakkokeyword.com/techo/article-research-guide/",
           "date": "Tue, 08 Dec 2026 00:09:43 +0000",
           "summary": "記事のリサーチは、「需要（読者が知りたいこと）」と「切り口（自分の記事が選ばれる理由）」の2つをつかむ作業と決めると、迷わず進められます。 やみくもに情報を集めるのをやめて、決まった順番で調べるだけで、調べる範囲も時間も ..."
-        },
-        {
-          "title": "ネットショップの集客方法は？需要から考える実践の手順",
-          "link": "https://rakkokeyword.com/techo/online-shop-customer-acquisition-steps/",
-          "date": "Thu, 03 Dec 2026 08:15:17 +0000",
-          "summary": "ネットショップの集客は、「買いたい人がどんな言葉で探しているか（需要）」から逆算して施策を選ぶと迷わずに進められます。 需要のある言葉が分かれば、商品ページに書く言葉も、ブログやSNSで発信するテーマも、広告に使うキーワ ..."
-        },
-        {
-          "title": "AIO対策とは？AIによる概要に引用される5つの手順",
-          "link": "https://rakkokeyword.com/techo/what-is-aio-how-to-be-cited/",
-          "date": "Wed, 02 Dec 2026 08:48:55 +0000",
-          "summary": "AIO対策とは、Googleの「AIによる概要」などAIの回答に、自社のページを情報源として引用・紹介してもらうための取り組みです。Googleは特別な最適化は不要と説明しており、SEOの土台の上で「質問に結論から答える ..."
-        },
-        {
-          "title": "楽天SEO対策とは？検索される商品名と上位表示のコツを解説",
-          "link": "https://rakkokeyword.com/techo/rakuten-seo-ranking-tips/",
-          "date": "Thu, 26 Nov 2026 00:34:29 +0000",
-          "summary": "楽天SEO対策とは、楽天市場内の検索（楽天サーチ）で自社商品を上位に表示させるための施策です。 土台になるのは、購入者が実際に検索している語を調べ、その語を商品名と商品ページに正しく入れることです。 難しい分析や大きな予 ..."
-        },
-        {
-          "title": "Xでフォロワーを増やすには？伸びるアカウントの運用のコツ",
-          "link": "https://rakkokeyword.com/techo/how-to-increase-x-followers/",
-          "date": "Mon, 16 Nov 2026 00:34:18 +0000",
-          "summary": "Xのフォロワーは、投稿の回数よりも「誰に向けて、何を、どう届けるか」を整えると増え始めます。 必要なのは特別な裏技ではなく、アルゴリズムの仕組みに沿った土台作り・発信テーマ選び・交流の3つです。 この記事では、企業や個人 ..."
         }
       ],
       "error": null
@@ -210,21 +210,21 @@
           "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
         },
         {
-          "title": "バイオメディシン向けEmbeddingGemmaのご紹介",
+          "title": "EmbeddingGemma for Biomedicineのご紹介",
           "titleOrig": "Introducing EmbeddingGemma for Biomedicine",
           "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
           "date": "Thu, 17 Dec 2026 17:00:00 +0000",
           "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
         },
         {
-          "title": "iOS向けの新しいGoogleファイナンスアプリをお試しください。リアルタイムの市場データと即時のインサイトが得られます。",
+          "title": "iOS用の新しいGoogleファイナンスアプリをお試しください。リアルタイムの市場データと即時のインサイトが得られます。",
           "titleOrig": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
           "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
           "date": "Thu, 17 Dec 2026 17:00:00 +0000",
           "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
         },
         {
-          "title": "2026年にアーティストがクリエイティブツールについて教えてくれたこと",
+          "title": "2026年にアーティストが教えてくれたクリエイティブツールについて",
           "titleOrig": "What artists taught us about creative tools in 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
           "date": "Thu, 17 Dec 2026 14:00:00 +0000",
@@ -293,7 +293,7 @@
       "feedUrl": "https://wordpress.org/news/feed/",
       "items": [
         {
-          "title": "WordPressブラウザ拡張機能がFirefoxで利用可能になりました",
+          "title": "WordPressブラウザー拡張機能がFirefoxで利用可能になりました",
           "titleOrig": "WordPress Browser Extension Now Available for Firefox",
           "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox/",
           "date": "Thu, 17 Dec 2026 17:11:19 +0000",
@@ -390,7 +390,7 @@
           "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog."
         },
         {
-          "title": "GitHub Copilot Fusionがモデルを選択する方法と、GitHub Copilot Dayで寄せられたその他の質問",
+          "title": "GitHub Copilot Fusionがモデルを選択する方法と、GitHub Copilot Dayにおけるその他の質問",
           "titleOrig": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
           "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
           "date": "Thu, 17 Dec 2026 23:34:10 +0000",
