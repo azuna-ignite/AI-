@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T03:57:26.009Z",
+  "fetchedAt": "2026-12-22T05:50:32.335Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -9,39 +9,8 @@
       "type": "youtube",
       "handle": "@mieruca-channel",
       "feedUrl": "",
-      "items": [
-        {
-          "title": "AI学習の拒否設定が共通化へ｜Google・OpenAI・Microsoftが対応表明、自社サイトにも必要？",
-          "link": "https://www.youtube.com/watch?v=zXjO4kasHiI",
-          "date": "2026-12-17T23:00:33.000Z",
-          "summary": ""
-        },
-        {
-          "title": "AIO対策で何を確認すべき？AI検索で自社の説明が実態とズレた3社の事例",
-          "link": "https://www.youtube.com/watch?v=QAdmwAchws4",
-          "date": "2026-12-15T23:00:13.000Z",
-          "summary": ""
-        },
-        {
-          "title": "Googleのスパムアップデート、昨年1回から今年5回に急増。AI生成スパムにAIで対抗｜SEO Weekly Update",
-          "link": "https://www.youtube.com/watch?v=-HRflrCsvXc",
-          "date": "2026-12-13T22:30:32.000Z",
-          "summary": ""
-        },
-        {
-          "title": "AIO（AI検索最適化）とは？SEOとの違い、AIO対策のやり方と効果測定",
-          "link": "https://www.youtube.com/watch?v=xJIkQ-3gETo",
-          "date": "2026-12-10T23:00:03.000Z",
-          "summary": ""
-        },
-        {
-          "title": "構造化データとは？SEO効果・リッチリザルト・AI検索との関係まで徹底解説",
-          "link": "https://www.youtube.com/watch?v=mB69c8fEUfI",
-          "date": "2026-12-08T23:00:31.000Z",
-          "summary": ""
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "Status code 503"
     },
     {
       "tool": "Ahrefs",
@@ -50,6 +19,12 @@
       "sourceType": "tool",
       "feedUrl": "https://ahrefs.com/blog/ja/feed/",
       "items": [
+        {
+          "title": "2026 年版！日本の AI 検索で最も言及されたブランド TOP 100",
+          "link": "https://ahrefs.com/ja/blog/most-mentioned-brands-ai-search-japan-2026/",
+          "date": "Mon, 21 Dec 2026 04:56:06 +0000",
+          "summary": "2026 年は、Google の検索結果に表示される AI 概要を読んだり、ChatGPT や Gem­i­ni に商品選びを相談したりと、検索のさまざまな場面で AI の回答を目にする一年でした。 Ahrefs の Erik Saris­sky が 2 億 1,700 万件のクエリを分析した国別調査によると、2026 年 10 月時点で、日本では検索結果を取得できた追跡キーワードの 51.8% "
+        },
         {
           "title": "センチメント分析をブランドに活用する方法：ChatGPT や Gemini の回答に表れる評判を追跡・改善する手順",
           "link": "https://ahrefs.com/ja/blog/ai-sentiment-analysis/",
@@ -73,12 +48,6 @@
           "link": "https://ahrefs.com/ja/blog/marketing-hub-tokyo-2026-hakuhodo-dy-one/",
           "date": "Sun, 13 Dec 2026 08:29:25 +0000",
           "summary": "Ahrefs Mar­ket­ing Hub Tokyo, Win­ter 2026 で Hakuho­do DY ONE の登 章良氏が講演。12 業界の AI の思考ログから、業界ごとに AI が確かめる観点と、ブランドが回答から外れる 4 つの「思考の癖」と打ち手を紹介します。"
-        },
-        {
-          "title": "AI 検索時代の PR 戦略：プレスリリースを AI 引用されやすい形式に変える 5 つの書き方",
-          "link": "https://ahrefs.com/ja/blog/press-release-ai-citation-strategy/",
-          "date": "Fri, 11 Dec 2026 03:35:44 +0000",
-          "summary": "AI 検索対策や AEO 対策に直結するプレスリリースの書き方 5 選を徹底解説。検索クエリから逆算した見出し設計、出典・比較対象を明記する数値表記、 FAQ の追加、構造化データ、 Ahrefs ブランドレーダーでの効果測定まで実践的な PR 戦略を紹介します。"
         }
       ],
       "error": null
@@ -91,7 +60,14 @@
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
         {
-          "title": "AIブランド認知度レポートを作成する [+ テンプレート]",
+          "title": "Semrushで市場におけるAIが最も多く引用するソースを見つけましょう[新機能]",
+          "titleOrig": "Find the top AI-cited sources in your market with Semrush [New feature]",
+          "link": "https://www.semrush.com/blog/find-top-ai-cited-sources-in-your-market-sources-overview/",
+          "date": "Mon, 21 Dec 2026 13:28:00 +0000",
+          "summary": "Semrush Sources Overview shows the domains and pages LLMs cite in recommendations related to your business. Benchmark your citations against competitors and get a top sources list."
+        },
+        {
+          "title": "AIブランド認知度レポートを作成する [+テンプレート]",
           "titleOrig": "Create an AI Brand Visibility Report [+ Template]",
           "link": "https://www.semrush.com/blog/create-ai-seo-search-marketing-report/",
           "date": "Thu, 17 Dec 2026 10:24:00 +0000",
@@ -112,18 +88,11 @@
           "summary": "Learn how LLM optimization (LLMO) can help you get more visibility in ChatGPT, Google AI Mode, and more."
         },
         {
-          "title": "ChatGPT がヘルプドキュメントを引用する理由 (および AI 対応にする方法)",
+          "title": "ChatGPT がヘルプドキュメントを引用する理由 (およびヘルプドキュメントを AI 対応にする方法)",
           "titleOrig": "Why ChatGPT cites help docs (and how to make yours AI-ready)",
           "link": "https://www.semrush.com/blog/knowledge-base-ai-citations/",
           "date": "Thu, 17 Dec 2026 09:29:00 +0000",
           "summary": "ChatGPT now cites help docs more than listicles. See why, what the most-cited help pages have in common, and seven steps to make your knowledge base AI-ready."
-        },
-        {
-          "title": "2027年版：厳選された8つのAI SEOツール（実際にテスト済み）",
-          "titleOrig": "8 best AI SEO tools for 2027 (tested firsthand)",
-          "link": "https://www.semrush.com/blog/best-ai-seo-tools/",
-          "date": "Thu, 17 Dec 2026 09:10:00 +0000",
-          "summary": "Discover the top AI SEO tools to track visibility, optimize content, and automate workflows. Real tests, clear picks, and expert tips for 2027."
         }
       ],
       "error": null
@@ -154,6 +123,18 @@
       "feedUrl": "https://rakkokeyword.com/techo/feed/",
       "items": [
         {
+          "title": "FAQの作り方とは？よくある質問を集める手順と書き方",
+          "link": "https://rakkokeyword.com/techo/how-to-create-faq/",
+          "date": "Mon, 21 Dec 2026 01:50:31 +0000",
+          "summary": "FAQは、思いつきで質問を並べるのではなく、「ユーザーが実際に抱いている質問」を集めてから作ると、使われるページになります。 問い合わせの記録が手元になくても、検索データを使えば、ユーザーがどんな言葉で何に迷っているのか ..."
+        },
+        {
+          "title": "アフィリエイトで売れない原因は？稼げない記事の見直し方",
+          "link": "https://rakkokeyword.com/techo/affiliate-not-selling-article-review/",
+          "date": "Mon, 21 Dec 2026 01:43:00 +0000",
+          "summary": "アフィリエイトで商品が売れないときは、やみくもに記事を増やす前に「どこで詰まっているか」を切り分けましょう。 収益は「アクセス」「クリック」「成約」「承認」という段階の掛け算で決まります。 詰まっている段階さえ分かれば、 ..."
+        },
+        {
           "title": "SEOライティングのコツは？検索上位を取る書き方の手順",
           "link": "https://rakkokeyword.com/techo/seo-writing-tips-ranking-steps/",
           "date": "Sat, 19 Dec 2026 09:51:48 +0000",
@@ -170,18 +151,6 @@
           "link": "https://rakkokeyword.com/techo/llmo-strategies-vs-aio-differences/",
           "date": "Sat, 19 Dec 2026 08:14:56 +0000",
           "summary": "LLMO対策は、AIに実際に聞かれている質問を集めて、その質問に自社が答えられる状態を作ることから始めれば、少ない工数でも的を外さずに進められます。 サイトの裏側の設定を整えるような技術的な施策から入るより、質問を起点に ..."
-        },
-        {
-          "title": "Xアナリティクスの見方は？伸びる投稿を見つける分析のコツ",
-          "link": "https://rakkokeyword.com/techo/x-analytics-analysis-tips/",
-          "date": "Sat, 19 Dec 2026 07:49:11 +0000",
-          "summary": "Xアナリティクスは、アカウント全体の分析画面を使うならXプレミアムへの加入が必要です。 ただし無料のアカウントでも、自分のポスト1件ごとの数値は確認できます。 この記事では、X（旧Twitter）の運用を任されたばかりの ..."
-        },
-        {
-          "title": "記事のリサーチ方法は？執筆前に需要と切り口をつかむ手順",
-          "link": "https://rakkokeyword.com/techo/article-research-guide/",
-          "date": "Tue, 08 Dec 2026 00:09:43 +0000",
-          "summary": "記事のリサーチは、「需要（読者が知りたいこと）」と「切り口（自分の記事が選ばれる理由）」の2つをつかむ作業と決めると、迷わず進められます。 やみくもに情報を集めるのをやめて、決まった順番で調べるだけで、調べる範囲も時間も ..."
         }
       ],
       "error": null
@@ -203,39 +172,39 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "Googleの2026年振り返り：エージェント時代の研究における画期的な進展",
+          "title": "2026年の最も役立つヒントとプロンプト70選",
+          "titleOrig": "70 of our most helpful tips and prompts of 2026",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "date": "Mon, 21 Dec 2026 16:00:00 +0000",
+          "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
+        },
+        {
+          "title": "Googleの2026年を振り返る：エージェント時代の研究における画期的な進歩",
           "titleOrig": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
           "date": "Fri, 18 Dec 2026 16:00:00 +0000",
           "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
         },
         {
-          "title": "EmbeddingGemma for Biomedicineのご紹介",
+          "title": "バイオメディシン向けEmbeddingGemmaのご紹介",
           "titleOrig": "Introducing EmbeddingGemma for Biomedicine",
           "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
           "date": "Thu, 17 Dec 2026 17:00:00 +0000",
           "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
         },
         {
-          "title": "iOS用の新しいGoogleファイナンスアプリをお試しください。リアルタイムの市場データと即時のインサイトが得られます。",
+          "title": "iOS向けの新しいGoogleファイナンスアプリをお試しください。リアルタイムの市場データと即時のインサイトが得られます。",
           "titleOrig": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
           "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
           "date": "Thu, 17 Dec 2026 17:00:00 +0000",
           "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
         },
         {
-          "title": "2026年にアーティストが教えてくれたクリエイティブツールについて",
+          "title": "2026年にアーティストがクリエイティブツールについて教えてくれたこと",
           "titleOrig": "What artists taught us about creative tools in 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
           "date": "Thu, 17 Dec 2026 14:00:00 +0000",
           "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
-        },
-        {
-          "title": "Gemini Titaniumで最先端のサイバーディフェンスを推進",
-          "titleOrig": "Advancing frontier cyber defense with Gemini Titanium",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-          "date": "Wed, 16 Dec 2026 16:00:00 +0000",
-          "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
         }
       ],
       "error": null
@@ -293,7 +262,7 @@
       "feedUrl": "https://wordpress.org/news/feed/",
       "items": [
         {
-          "title": "WordPressブラウザー拡張機能がFirefoxで利用可能になりました",
+          "title": "WordPressブラウザ拡張機能がFirefoxで利用可能になりました",
           "titleOrig": "WordPress Browser Extension Now Available for Firefox",
           "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox/",
           "date": "Thu, 17 Dec 2026 17:11:19 +0000",
@@ -307,7 +276,7 @@
           "summary": "The new WordPress Ski Club collection is available at WordPress Mercantile. Enjoy free shipping on orders over $50 USD through Sunday, December 20, 2026, wherever we ship. It’s been a year of building"
         },
         {
-          "title": "WordCamp India 2027がアーメダバードで開催されます",
+          "title": "WordCamp India 2027がアフマダーバードで開催されます",
           "titleOrig": "WordCamp India 2027 is Coming to Ahmedabad",
           "link": "https://wordpress.org/news/2026/12/wc-india-coming-to-ahmedabad/",
           "date": "Tue, 15 Dec 2026 16:56:21 +0000",
@@ -338,6 +307,20 @@
       "feedUrl": "https://obsidian.md/changelog.xml",
       "items": [
         {
+          "title": "Obsidian 1.16.2モバイル（早期アクセス）",
+          "titleOrig": "Obsidian 1.16.2 Mobile (Early access)",
+          "link": "https://obsidian.md/changelog/2026-12-21-mobile-v1.16.2/",
+          "date": "2026-12-21T00:00:00.000Z",
+          "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.2. This update makes Quick Capture on iOS faster to open and save, and brings native alerts and sheets, a cleaner Android title sty"
+        },
+        {
+          "title": "Obsidian 1.16.2 デスクトップ（早期アクセス）",
+          "titleOrig": "Obsidian 1.16.2 Desktop (Early access)",
+          "link": "https://obsidian.md/changelog/2026-12-21-desktop-v1.16.2/",
+          "date": "2026-12-21T00:00:00.000Z",
+          "summary": "This update lets you pin commands and jump to their hotkeys directly from the Command palette, makes formatting with nothing selected work more smoothly in the editor, and makes large Markdown tables "
+        },
+        {
           "title": "Obsidian 1.16.1モバイル（早期アクセス）",
           "titleOrig": "Obsidian 1.16.1 Mobile (Early access)",
           "link": "https://obsidian.md/changelog/2026-12-09-mobile-v1.16.1/",
@@ -357,20 +340,6 @@
           "link": "https://obsidian.md/changelog/2026-12-02-mobile-v1.16.0/",
           "date": "2026-12-02T00:00:00.000Z",
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.0. This update introduces a native mobile interface, a formatting keyboard and Markdown Gamepad, built-in scanning and drawing, and"
-        },
-        {
-          "title": "Obsidian 1.16.0 デスクトップ版（早期アクセス）",
-          "titleOrig": "Obsidian 1.16.0 Desktop (Early access)",
-          "link": "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/",
-          "date": "2026-12-02T00:00:00.000Z",
-          "summary": "This update introduces a date and time picker with format settings, a default template for new notes, tag renaming, and faster startup. Date picker and format settings Date and time properties now hav"
-        },
-        {
-          "title": "Obsidian 1.15.1モバイル（公開）",
-          "titleOrig": "Obsidian 1.15.1 Mobile (Public)",
-          "link": "https://obsidian.md/changelog/2026-11-12-mobile-v1.15.1/",
-          "date": "2026-11-12T00:00:00.000Z",
-          "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.15.1. New Added the Web viewer core plugin. With Open external links turned on in its settings, links to web pages open in an in-app b"
         }
       ],
       "error": null
@@ -382,6 +351,20 @@
       "sourceType": "tool",
       "feedUrl": "https://github.blog/feed/",
       "items": [
+        {
+          "title": "Git 2.98のハイライト",
+          "titleOrig": "Highlights from Git 2.98",
+          "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "date": "Mon, 21 Dec 2026 17:30:16 +0000",
+          "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.9"
+        },
+        {
+          "title": "これらは、GitHubの従業員が毎日使用しているCopilotのスキルです。",
+          "titleOrig": "These are the Copilot skills GitHub employees use every day",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "date": "Mon, 21 Dec 2026 16:00:00 +0000",
+          "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The Git"
+        },
         {
           "title": "Code ScanningにカスタムCodeQLクエリを追加する",
           "titleOrig": "Adding custom CodeQL queries to Code Scanning",
@@ -402,20 +385,6 @@
           "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
           "date": "Wed, 16 Dec 2026 17:31:44 +0000",
           "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog."
-        },
-        {
-          "title": "GitHub Copilot Fusionがコーディングエージェントのタスクでエネルギーを節約する方法",
-          "titleOrig": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-          "date": "Tue, 15 Dec 2026 16:00:00 +0000",
-          "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save e"
-        },
-        {
-          "title": "2026年5月のGitHubセキュリティインシデントに関する最新情報",
-          "titleOrig": "Update on the May 2026 GitHub security incident",
-          "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-          "date": "Thu, 10 Dec 2026 22:01:44 +0000",
-          "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on T"
         }
       ],
       "error": null
