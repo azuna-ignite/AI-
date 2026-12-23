@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T05:50:32.335Z",
+  "fetchedAt": "2026-12-23T05:04:50.058Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -60,14 +60,14 @@
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
         {
-          "title": "Semrushで市場におけるAIが最も多く引用するソースを見つけましょう[新機能]",
+          "title": "Semrushで市場におけるAIが最も多く引用するソースを見つけましょう [新機能]",
           "titleOrig": "Find the top AI-cited sources in your market with Semrush [New feature]",
           "link": "https://www.semrush.com/blog/find-top-ai-cited-sources-in-your-market-sources-overview/",
           "date": "Mon, 21 Dec 2026 13:28:00 +0000",
           "summary": "Semrush Sources Overview shows the domains and pages LLMs cite in recommendations related to your business. Benchmark your citations against competitors and get a top sources list."
         },
         {
-          "title": "AIブランド認知度レポートを作成する [+テンプレート]",
+          "title": "AIブランド認知度レポートを作成する [+ テンプレート]",
           "titleOrig": "Create an AI Brand Visibility Report [+ Template]",
           "link": "https://www.semrush.com/blog/create-ai-seo-search-marketing-report/",
           "date": "Thu, 17 Dec 2026 10:24:00 +0000",
@@ -88,7 +88,7 @@
           "summary": "Learn how LLM optimization (LLMO) can help you get more visibility in ChatGPT, Google AI Mode, and more."
         },
         {
-          "title": "ChatGPT がヘルプドキュメントを引用する理由 (およびヘルプドキュメントを AI 対応にする方法)",
+          "title": "ChatGPT がヘルプドキュメントを引用する理由 (および AI 対応にする方法)",
           "titleOrig": "Why ChatGPT cites help docs (and how to make yours AI-ready)",
           "link": "https://www.semrush.com/blog/knowledge-base-ai-citations/",
           "date": "Thu, 17 Dec 2026 09:29:00 +0000",
@@ -179,14 +179,14 @@
           "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
         },
         {
-          "title": "Googleの2026年を振り返る：エージェント時代の研究における画期的な進歩",
+          "title": "Googleの2026年振り返り：エージェント時代の研究における画期的な進展",
           "titleOrig": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
           "date": "Fri, 18 Dec 2026 16:00:00 +0000",
           "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
         },
         {
-          "title": "バイオメディシン向けEmbeddingGemmaのご紹介",
+          "title": "バイオメディカル分野向けEmbeddingGemmaのご紹介",
           "titleOrig": "Introducing EmbeddingGemma for Biomedicine",
           "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
           "date": "Thu, 17 Dec 2026 17:00:00 +0000",
@@ -262,7 +262,7 @@
       "feedUrl": "https://wordpress.org/news/feed/",
       "items": [
         {
-          "title": "WordPressブラウザ拡張機能がFirefoxで利用可能になりました",
+          "title": "WordPressブラウザー拡張機能がFirefoxで利用可能になりました",
           "titleOrig": "WordPress Browser Extension Now Available for Firefox",
           "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox/",
           "date": "Thu, 17 Dec 2026 17:11:19 +0000",
@@ -307,6 +307,20 @@
       "feedUrl": "https://obsidian.md/changelog.xml",
       "items": [
         {
+          "title": "Obsidian 1.16モバイル（公開）",
+          "titleOrig": "Obsidian 1.16 Mobile (Public)",
+          "link": "https://obsidian.md/changelog/2026-12-22-mobile-v1.16.2/",
+          "date": "2026-12-22T00:00:00.000Z",
+          "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.2. This update introduces a native mobile interface, a formatting keyboard and Markdown Gamepad, built-in scanning and drawing, Qui"
+        },
+        {
+          "title": "Obsidian 1.16 デスクトップ版（公開版）",
+          "titleOrig": "Obsidian 1.16 Desktop (Public)",
+          "link": "https://obsidian.md/changelog/2026-12-22-desktop-v1.16.2/",
+          "date": "2026-12-22T00:00:00.000Z",
+          "summary": "This update introduces a date and time picker with format settings, a default template for new notes, tag renaming, reorganized file and link menus, and faster startup. Date picker and format settings"
+        },
+        {
           "title": "Obsidian 1.16.2モバイル（早期アクセス）",
           "titleOrig": "Obsidian 1.16.2 Mobile (Early access)",
           "link": "https://obsidian.md/changelog/2026-12-21-mobile-v1.16.2/",
@@ -326,20 +340,6 @@
           "link": "https://obsidian.md/changelog/2026-12-09-mobile-v1.16.1/",
           "date": "2026-12-09T00:00:00.000Z",
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.1. This update improves the new native interface with revamped tab switching and customization options for the navigation bar and e"
-        },
-        {
-          "title": "Obsidian 1.16.1 デスクトップ（早期アクセス）",
-          "titleOrig": "Obsidian 1.16.1 Desktop (Early access)",
-          "link": "https://obsidian.md/changelog/2026-12-09-desktop-v1.16.1/",
-          "date": "2026-12-09T00:00:00.000Z",
-          "summary": "This update reorganizes file and link menus, adds searchable file menus to the Quick switcher, and lets you switch between find and replace in a note. New Added searchable file menus to the Quick swit"
-        },
-        {
-          "title": "Obsidian 1.16.0モバイル（早期アクセス）",
-          "titleOrig": "Obsidian 1.16.0 Mobile (Early access)",
-          "link": "https://obsidian.md/changelog/2026-12-02-mobile-v1.16.0/",
-          "date": "2026-12-02T00:00:00.000Z",
-          "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.0. This update introduces a native mobile interface, a formatting keyboard and Markdown Gamepad, built-in scanning and drawing, and"
         }
       ],
       "error": null
@@ -351,6 +351,13 @@
       "sourceType": "tool",
       "feedUrl": "https://github.blog/feed/",
       "items": [
+        {
+          "title": "データ分析エージェントがリクエストの合間に学習できるとしたらどうでしょうか？",
+          "titleOrig": "What if your data analytics agent can learn in between requests?",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+          "date": "Tue, 22 Dec 2026 16:00:00 +0000",
+          "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog."
+        },
         {
           "title": "Git 2.98のハイライト",
           "titleOrig": "Highlights from Git 2.98",
@@ -373,18 +380,11 @@
           "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog."
         },
         {
-          "title": "GitHub Copilot Fusionがモデルを選択する方法と、GitHub Copilot Dayにおけるその他の質問",
+          "title": "GitHub Copilot Fusionがモデルを選択する方法と、GitHub Copilot Dayで寄せられたその他の質問",
           "titleOrig": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
           "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
           "date": "Thu, 17 Dec 2026 23:34:10 +0000",
           "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub"
-        },
-        {
-          "title": "GitHub Copilotをより効果的に活用するためにEvalsを使用する方法",
-          "titleOrig": "How to use evals to make GitHub Copilot more effective",
-          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-          "date": "Wed, 16 Dec 2026 17:31:44 +0000",
-          "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog."
         }
       ],
       "error": null
