@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T05:04:50.058Z",
+  "fetchedAt": "2026-12-24T05:12:11.736Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -20,6 +20,18 @@
       "feedUrl": "https://ahrefs.com/blog/ja/feed/",
       "items": [
         {
+          "title": "SEO から AI 検索へ。NEXER Group が Ahrefs ブランドレーダーで実践する次世代の検索マーケティング支援",
+          "link": "https://ahrefs.com/ja/blog/case-study-nexer-group/",
+          "date": "Thu, 24 Dec 2026 03:19:12 +0000",
+          "summary": "20 年以上にわたり SEO に取り組んできた株式会社NEXER Group（以下、NEXER Group）は、現在、Ahrefs のエンタープライズプランを利用し、SEO と AI 検索の両面から企業の集客を支援しています。 同社の AI 検索対策サービスの中核を担うのが、Ahrefs ブランドレーダーのカスタムプロンプトです。支援先の中小企業が扱う商材に合わせて質問を設定し、複数の AI がど"
+        },
+        {
+          "title": "Agent Desk、ジャーニー分析、チャネルグループ、その他のアップデート｜2026年 11月 ~ 12月",
+          "link": "https://ahrefs.com/ja/blog/november-december-2026-roundup/",
+          "date": "Thu, 24 Dec 2026 02:12:44 +0000",
+          "summary": "今月は全 6 件の新機能とアップデートがあります。AI マーケティングエージェントの新しい作業スペース「Agent Desk」から、サイトエクスプローラーへのキーワードリスト追加まで、順番に見ていきましょう。 マーケティング業務を AI に任せやすくするため、Ahrefs に新しい作業スペース「Agent Desk」が加わりました。従来の Ask Ahrefs は「Agent A」に名称を変更し、"
+        },
+        {
           "title": "2026 年版！日本の AI 検索で最も言及されたブランド TOP 100",
           "link": "https://ahrefs.com/ja/blog/most-mentioned-brands-ai-search-japan-2026/",
           "date": "Mon, 21 Dec 2026 04:56:06 +0000",
@@ -36,18 +48,6 @@
           "link": "https://ahrefs.com/ja/blog/everything-old-in-seo-is-new-again/",
           "date": "Thu, 17 Dec 2026 07:40:32 +0000",
           "summary": "SEO の歴史をたどると、AEO・AI 検索の「新しい」対策の多くは 1873 年の判例引用リストや 1964 年の引用索引にルーツがありました。権威性・チャンク化など 7 つの手法の起源と、AI 検索で活かす方法を、Ahrefs の調査データとともに解説します。"
-        },
-        {
-          "title": "AI 検索の可視性ツールおすすめ 8選【2027年版】｜AI 検索順位チェックツールをプロンプト単価・主要機能で比較",
-          "link": "https://ahrefs.com/ja/blog/ai-rank-tracking/",
-          "date": "Thu, 17 Dec 2026 03:33:53 +0000",
-          "summary": "AI rank track­ing tools を 8 つ比較。ChatGPT・Gemini・Google AI Overviews での自社ブランドの言及や順位を追跡できるツールを、月額料金とプロンプト単価（$0.60〜$1.98）、対応 AI プラットフォームで整理します。"
-        },
-        {
-          "title": "AI は“答える前に”何を考えているのか ― 10 業界以上の思考プロセスから読み解く AI 最適化（Hakuhodo DY ONE 登 章良氏）",
-          "link": "https://ahrefs.com/ja/blog/marketing-hub-tokyo-2026-hakuhodo-dy-one/",
-          "date": "Sun, 13 Dec 2026 08:29:25 +0000",
-          "summary": "Ahrefs Mar­ket­ing Hub Tokyo, Win­ter 2026 で Hakuho­do DY ONE の登 章良氏が講演。12 業界の AI の思考ログから、業界ごとに AI が確かめる観点と、ブランドが回答から外れる 4 つの「思考の癖」と打ち手を紹介します。"
         }
       ],
       "error": null
@@ -60,6 +60,13 @@
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
         {
+          "title": "汚染されたSERPとGoogleのサインインウォール：SemrushにおけるGoogleランキングデータの最新情報",
+          "titleOrig": "Poisoned SERPs and Google's sign-in wall: An update on Google ranking data in Semrush",
+          "link": "https://www.semrush.com/blog/poisoned-serps/",
+          "date": "Wed, 23 Dec 2026 11:10:00 +0000",
+          "summary": "Learn how Semrush is addressing “poisoned” Google Search results, validating ranking data, and investing in visibility for users."
+        },
+        {
           "title": "Semrushで市場におけるAIが最も多く引用するソースを見つけましょう [新機能]",
           "titleOrig": "Find the top AI-cited sources in your market with Semrush [New feature]",
           "link": "https://www.semrush.com/blog/find-top-ai-cited-sources-in-your-market-sources-overview/",
@@ -67,14 +74,14 @@
           "summary": "Semrush Sources Overview shows the domains and pages LLMs cite in recommendations related to your business. Benchmark your citations against competitors and get a top sources list."
         },
         {
-          "title": "AIブランド認知度レポートを作成する [+ テンプレート]",
+          "title": "AIブランド認知度レポートを作成する [+テンプレート]",
           "titleOrig": "Create an AI Brand Visibility Report [+ Template]",
           "link": "https://www.semrush.com/blog/create-ai-seo-search-marketing-report/",
           "date": "Thu, 17 Dec 2026 10:24:00 +0000",
           "summary": "Pair AI share of voice, citations, and sentiment with GA4 conversions in one report leadership can act on. Free template and Semrush steps included."
         },
         {
-          "title": "アンサーエンジン最適化とは何か（およびその方法）",
+          "title": "回答エンジン最適化とは何か（およびその実施方法）",
           "titleOrig": "What is answer engine optimization (and how to do it)",
           "link": "https://www.semrush.com/blog/answer-engine-optimization/",
           "date": "Thu, 17 Dec 2026 09:59:00 +0000",
@@ -86,13 +93,6 @@
           "link": "https://www.semrush.com/blog/llm-optimization/",
           "date": "Thu, 17 Dec 2026 09:44:00 +0000",
           "summary": "Learn how LLM optimization (LLMO) can help you get more visibility in ChatGPT, Google AI Mode, and more."
-        },
-        {
-          "title": "ChatGPT がヘルプドキュメントを引用する理由 (および AI 対応にする方法)",
-          "titleOrig": "Why ChatGPT cites help docs (and how to make yours AI-ready)",
-          "link": "https://www.semrush.com/blog/knowledge-base-ai-citations/",
-          "date": "Thu, 17 Dec 2026 09:29:00 +0000",
-          "summary": "ChatGPT now cites help docs more than listicles. See why, what the most-cited help pages have in common, and seven steps to make your knowledge base AI-ready."
         }
       ],
       "error": null
@@ -172,7 +172,7 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "2026年の最も役立つヒントとプロンプト70選",
+          "title": "2026年版、最も役立つ70のヒントとプロンプト",
           "titleOrig": "70 of our most helpful tips and prompts of 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
           "date": "Mon, 21 Dec 2026 16:00:00 +0000",
@@ -186,14 +186,14 @@
           "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
         },
         {
-          "title": "バイオメディカル分野向けEmbeddingGemmaのご紹介",
+          "title": "EmbeddingGemma for Biomedicineのご紹介",
           "titleOrig": "Introducing EmbeddingGemma for Biomedicine",
           "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
           "date": "Thu, 17 Dec 2026 17:00:00 +0000",
           "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
         },
         {
-          "title": "iOS向けの新しいGoogleファイナンスアプリをお試しください。リアルタイムの市場データと即時のインサイトが得られます。",
+          "title": "iOS用の新しいGoogleファイナンスアプリをお試しください。リアルタイムの市場データと即時のインサイトが得られます。",
           "titleOrig": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
           "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
           "date": "Thu, 17 Dec 2026 17:00:00 +0000",
@@ -262,7 +262,7 @@
       "feedUrl": "https://wordpress.org/news/feed/",
       "items": [
         {
-          "title": "WordPressブラウザー拡張機能がFirefoxで利用可能になりました",
+          "title": "WordPressブラウザ拡張機能がFirefoxで利用可能になりました",
           "titleOrig": "WordPress Browser Extension Now Available for Firefox",
           "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox/",
           "date": "Thu, 17 Dec 2026 17:11:19 +0000",
@@ -314,7 +314,7 @@
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.2. This update introduces a native mobile interface, a formatting keyboard and Markdown Gamepad, built-in scanning and drawing, Qui"
         },
         {
-          "title": "Obsidian 1.16 デスクトップ版（公開版）",
+          "title": "Obsidian 1.16 デスクトップ（公開）",
           "titleOrig": "Obsidian 1.16 Desktop (Public)",
           "link": "https://obsidian.md/changelog/2026-12-22-desktop-v1.16.2/",
           "date": "2026-12-22T00:00:00.000Z",
@@ -380,7 +380,7 @@
           "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog."
         },
         {
-          "title": "GitHub Copilot Fusionがモデルを選択する方法と、GitHub Copilot Dayで寄せられたその他の質問",
+          "title": "GitHub Copilot Fusionがモデルを選択する方法と、GitHub Copilot Dayにおけるその他の質問",
           "titleOrig": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
           "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
           "date": "Thu, 17 Dec 2026 23:34:10 +0000",
