@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T05:12:11.736Z",
+  "fetchedAt": "2026-12-25T04:57:08.610Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -60,14 +60,14 @@
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
         {
-          "title": "汚染されたSERPとGoogleのサインインウォール：SemrushにおけるGoogleランキングデータの最新情報",
+          "title": "改ざんされたSERPとGoogleのサインイン画面：SemrushにおけるGoogleランキングデータの最新情報",
           "titleOrig": "Poisoned SERPs and Google's sign-in wall: An update on Google ranking data in Semrush",
           "link": "https://www.semrush.com/blog/poisoned-serps/",
           "date": "Wed, 23 Dec 2026 11:10:00 +0000",
           "summary": "Learn how Semrush is addressing “poisoned” Google Search results, validating ranking data, and investing in visibility for users."
         },
         {
-          "title": "Semrushで市場におけるAIが最も多く引用するソースを見つけましょう [新機能]",
+          "title": "Semrushで市場におけるAI引用数の多いソースを見つけましょう[新機能]",
           "titleOrig": "Find the top AI-cited sources in your market with Semrush [New feature]",
           "link": "https://www.semrush.com/blog/find-top-ai-cited-sources-in-your-market-sources-overview/",
           "date": "Mon, 21 Dec 2026 13:28:00 +0000",
@@ -81,7 +81,7 @@
           "summary": "Pair AI share of voice, citations, and sentiment with GA4 conversions in one report leadership can act on. Free template and Semrush steps included."
         },
         {
-          "title": "回答エンジン最適化とは何か（およびその実施方法）",
+          "title": "アンサーエンジン最適化とは何か（およびその方法）",
           "titleOrig": "What is answer engine optimization (and how to do it)",
           "link": "https://www.semrush.com/blog/answer-engine-optimization/",
           "date": "Thu, 17 Dec 2026 09:59:00 +0000",
@@ -172,7 +172,7 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "2026年版、最も役立つ70のヒントとプロンプト",
+          "title": "2026年の最も役立つヒントとプロンプト70選",
           "titleOrig": "70 of our most helpful tips and prompts of 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
           "date": "Mon, 21 Dec 2026 16:00:00 +0000",
@@ -186,7 +186,7 @@
           "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
         },
         {
-          "title": "EmbeddingGemma for Biomedicineのご紹介",
+          "title": "バイオメディシン向けEmbeddingGemmaのご紹介",
           "titleOrig": "Introducing EmbeddingGemma for Biomedicine",
           "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
           "date": "Thu, 17 Dec 2026 17:00:00 +0000",
@@ -262,7 +262,7 @@
       "feedUrl": "https://wordpress.org/news/feed/",
       "items": [
         {
-          "title": "WordPressブラウザ拡張機能がFirefoxで利用可能になりました",
+          "title": "WordPressブラウザー拡張機能がFirefoxで利用可能になりました",
           "titleOrig": "WordPress Browser Extension Now Available for Firefox",
           "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox/",
           "date": "Thu, 17 Dec 2026 17:11:19 +0000",
@@ -276,7 +276,7 @@
           "summary": "The new WordPress Ski Club collection is available at WordPress Mercantile. Enjoy free shipping on orders over $50 USD through Sunday, December 20, 2026, wherever we ship. It’s been a year of building"
         },
         {
-          "title": "WordCamp India 2027がアフマダーバードで開催されます",
+          "title": "WordCamp India 2027がアーメダバードで開催されます",
           "titleOrig": "WordCamp India 2027 is Coming to Ahmedabad",
           "link": "https://wordpress.org/news/2026/12/wc-india-coming-to-ahmedabad/",
           "date": "Tue, 15 Dec 2026 16:56:21 +0000",
@@ -380,7 +380,7 @@
           "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog."
         },
         {
-          "title": "GitHub Copilot Fusionがモデルを選択する方法と、GitHub Copilot Dayにおけるその他の質問",
+          "title": "GitHub Copilot Fusionがモデルを選択する方法と、GitHub Copilot Dayで寄せられたその他の質問",
           "titleOrig": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
           "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
           "date": "Thu, 17 Dec 2026 23:34:10 +0000",
@@ -396,6 +396,12 @@
       "sourceType": "media",
       "feedUrl": "https://www.mindfactory.co.jp/blog/feed/",
       "items": [
+        {
+          "title": "年末年始休暇のお知らせ",
+          "link": "https://www.mindfactory.co.jp/blog/8452",
+          "date": "Thu, 24 Dec 2026 10:26:42 +0000",
+          "summary": "平素は格別のお引き立てを賜り、厚く御礼申し上げます。誠に勝手ながら、弊社は、下記の期間を年末年始休業とさせていただきます。 ■ 年末年始休暇期間2026年12月25日（金）～2027年1月4日（月） ご不便をおかけいたし […]"
+        },
         {
           "title": "【新入社員インタビュー】プリ機のUIデザインから新天地へ。￼",
           "link": "https://www.mindfactory.co.jp/blog/8439",
@@ -419,12 +425,6 @@
           "link": "https://www.mindfactory.co.jp/blog/8364",
           "date": "Mon, 16 Feb 2026 08:57:39 +0000",
           "summary": "株式会社フェローズが運営する、日本全国のクリエイターを応援するためのWEBメディア「CREATORS STATION」に、弊社代表 富岡のインタビュー記事が掲載されました。自身のこれまでのキャリアから、事業内容、今後の展 […]"
-        },
-        {
-          "title": "年末年始休暇のお知らせ",
-          "link": "https://www.mindfactory.co.jp/blog/8357",
-          "date": "Fri, 05 Dec 2025 09:20:14 +0000",
-          "summary": "平素は格別のお引き立てを賜り、厚く御礼申し上げます。誠に勝手ながら、弊社は、下記の期間を年末年始休業とさせていただきます。 ■ 年末年始休暇期間2025年12月27日（土）～2026年1月4日（日） ご不便をおかけいたし […]"
         }
       ],
       "error": null
