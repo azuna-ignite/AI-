@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T04:57:08.610Z",
+  "fetchedAt": "2026-12-26T04:55:03.297Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -60,14 +60,14 @@
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
         {
-          "title": "改ざんされたSERPとGoogleのサインイン画面：SemrushにおけるGoogleランキングデータの最新情報",
+          "title": "汚染されたSERPとGoogleのサインインウォール：SemrushにおけるGoogleランキングデータの最新情報",
           "titleOrig": "Poisoned SERPs and Google's sign-in wall: An update on Google ranking data in Semrush",
           "link": "https://www.semrush.com/blog/poisoned-serps/",
           "date": "Wed, 23 Dec 2026 11:10:00 +0000",
           "summary": "Learn how Semrush is addressing “poisoned” Google Search results, validating ranking data, and investing in visibility for users."
         },
         {
-          "title": "Semrushで市場におけるAI引用数の多いソースを見つけましょう[新機能]",
+          "title": "Semrushで市場におけるAIが最も多く引用するソースを見つけましょう[新機能]",
           "titleOrig": "Find the top AI-cited sources in your market with Semrush [New feature]",
           "link": "https://www.semrush.com/blog/find-top-ai-cited-sources-in-your-market-sources-overview/",
           "date": "Mon, 21 Dec 2026 13:28:00 +0000",
@@ -123,6 +123,24 @@
       "feedUrl": "https://rakkokeyword.com/techo/feed/",
       "items": [
         {
+          "title": "MEO対策とは？SEOとの違いと店舗集客のやり方",
+          "link": "https://rakkokeyword.com/techo/meo-vs-seo-local-marketing/",
+          "date": "Fri, 25 Dec 2026 08:14:05 +0000",
+          "summary": "地図検索で見つけてもらう土台は、店舗情報を正確にそろえ、口コミと写真を積み重ねることです。 基本的な取り組みは無料で始められます。 ただし、どの言葉で見つけてもらいたいかが決まっていないと、情報を整える方向が定まりません ..."
+        },
+        {
+          "title": "SEOの効果測定のやり方と見るべき指標",
+          "link": "https://rakkokeyword.com/techo/seo-measurement-and-metrics/",
+          "date": "Fri, 25 Dec 2026 07:55:01 +0000",
+          "summary": "SEOの成果は、施策の前後で同じ指標を同じ条件で比べると、数字で説明できるようになります。 最初に見るのは、検索順位と流入キーワードの2つです。どちらも無料で使えるツールから確認を始められます。 本記事では、SEO施策の ..."
+        },
+        {
+          "title": "SEOの順位変動の原因と確認すべきポイント",
+          "link": "https://rakkokeyword.com/techo/seo-ranking-fluctuation-causes-checkpoints/",
+          "date": "Fri, 25 Dec 2026 07:17:49 +0000",
+          "summary": "SEOの順位変動は、Google側の要因と自サイト側の要因を順番に確認すれば、原因をかなり絞り込めます。 確認に使うのは、Googleの公式情報、Google Search Console、検索順位チェックツールの3つで ..."
+        },
+        {
           "title": "FAQの作り方とは？よくある質問を集める手順と書き方",
           "link": "https://rakkokeyword.com/techo/how-to-create-faq/",
           "date": "Mon, 21 Dec 2026 01:50:31 +0000",
@@ -133,24 +151,6 @@
           "link": "https://rakkokeyword.com/techo/affiliate-not-selling-article-review/",
           "date": "Mon, 21 Dec 2026 01:43:00 +0000",
           "summary": "アフィリエイトで商品が売れないときは、やみくもに記事を増やす前に「どこで詰まっているか」を切り分けましょう。 収益は「アクセス」「クリック」「成約」「承認」という段階の掛け算で決まります。 詰まっている段階さえ分かれば、 ..."
-        },
-        {
-          "title": "SEOライティングのコツは？検索上位を取る書き方の手順",
-          "link": "https://rakkokeyword.com/techo/seo-writing-tips-ranking-steps/",
-          "date": "Sat, 19 Dec 2026 09:51:48 +0000",
-          "summary": "SEOライティングは、正しい手順と基本ルールを押さえれば、初心者でも再現性のある形で身につけられます。 特別な文才は必要なく、「読者の疑問を調べる→構成を作る→ルールに沿って書く→公開後に直す」という流れを守ることが上位 ..."
-        },
-        {
-          "title": "SEO内部対策のやり方と優先すべきチェック項目",
-          "link": "https://rakkokeyword.com/techo/on-page-seo-checklist-priorities/",
-          "date": "Sat, 19 Dec 2026 08:59:08 +0000",
-          "summary": "記事を追加しても順位が伸びないときは、サイト内部の設定や構造が原因になっている場合があります。 SEO内部対策は、項目を一覧にして優先度の高いものから確認すれば、エンジニアでなくても進められます。 この記事では、自サイト ..."
-        },
-        {
-          "title": "LLMO対策のやり方とは？AIOとの違いと優先すべき施策",
-          "link": "https://rakkokeyword.com/techo/llmo-strategies-vs-aio-differences/",
-          "date": "Sat, 19 Dec 2026 08:14:56 +0000",
-          "summary": "LLMO対策は、AIに実際に聞かれている質問を集めて、その質問に自社が答えられる状態を作ることから始めれば、少ない工数でも的を外さずに進められます。 サイトの裏側の設定を整えるような技術的な施策から入るより、質問を起点に ..."
         }
       ],
       "error": null
@@ -172,7 +172,7 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "2026年の最も役立つヒントとプロンプト70選",
+          "title": "2026年版、最も役立つ70のヒントとプロンプト",
           "titleOrig": "70 of our most helpful tips and prompts of 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
           "date": "Mon, 21 Dec 2026 16:00:00 +0000",
@@ -186,7 +186,7 @@
           "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
         },
         {
-          "title": "バイオメディシン向けEmbeddingGemmaのご紹介",
+          "title": "EmbeddingGemma for Biomedicineのご紹介",
           "titleOrig": "Introducing EmbeddingGemma for Biomedicine",
           "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
           "date": "Thu, 17 Dec 2026 17:00:00 +0000",
@@ -200,7 +200,7 @@
           "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
         },
         {
-          "title": "2026年にアーティストがクリエイティブツールについて教えてくれたこと",
+          "title": "2026年にアーティストが教えてくれたクリエイティブツールについて",
           "titleOrig": "What artists taught us about creative tools in 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
           "date": "Thu, 17 Dec 2026 14:00:00 +0000",
@@ -262,14 +262,14 @@
       "feedUrl": "https://wordpress.org/news/feed/",
       "items": [
         {
-          "title": "WordPressブラウザー拡張機能がFirefoxで利用可能になりました",
+          "title": "WordPressブラウザ拡張機能がFirefoxで利用可能になりました",
           "titleOrig": "WordPress Browser Extension Now Available for Firefox",
           "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox/",
           "date": "Thu, 17 Dec 2026 17:11:19 +0000",
           "summary": "The official WordPress Browser Extension is now available for Firefox on desktop through Firefox Add-ons. It joins the versions released in August for Google Chrome and Chromium-based browsers in the "
         },
         {
-          "title": "WordPressスキークラブコレクションが利用可能になりました",
+          "title": "WordPressスキークラブコレクションが登場",
           "titleOrig": "The WordPress Ski Club Collection Is Now Available",
           "link": "https://wordpress.org/news/2026/12/wp-ski-club-collection/",
           "date": "Wed, 16 Dec 2026 15:17:16 +0000",
