@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T04:43:06.768Z",
+  "fetchedAt": "2026-12-28T05:07:43.491Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -67,21 +67,21 @@
           "summary": "Learn how Semrush is addressing “poisoned” Google Search results, validating ranking data, and investing in visibility for users."
         },
         {
-          "title": "Semrushで市場におけるAI引用数の多いソースを見つけましょう[新機能]",
+          "title": "Semrushで市場におけるAIが最も多く引用するソースを見つけましょう[新機能]",
           "titleOrig": "Find the top AI-cited sources in your market with Semrush [New feature]",
           "link": "https://www.semrush.com/blog/find-top-ai-cited-sources-in-your-market-sources-overview/",
           "date": "Mon, 21 Dec 2026 13:28:00 +0000",
           "summary": "Semrush Sources Overview shows the domains and pages LLMs cite in recommendations related to your business. Benchmark your citations against competitors and get a top sources list."
         },
         {
-          "title": "AIブランド認知度レポートを作成する [+ テンプレート]",
+          "title": "AIブランド認知度レポートを作成する [+テンプレート]",
           "titleOrig": "Create an AI Brand Visibility Report [+ Template]",
           "link": "https://www.semrush.com/blog/create-ai-seo-search-marketing-report/",
           "date": "Thu, 17 Dec 2026 10:24:00 +0000",
           "summary": "Pair AI share of voice, citations, and sentiment with GA4 conversions in one report leadership can act on. Free template and Semrush steps included."
         },
         {
-          "title": "回答エンジン最適化とは何か（およびその実施方法）",
+          "title": "アンサーエンジン最適化とは何か（およびその方法）",
           "titleOrig": "What is answer engine optimization (and how to do it)",
           "link": "https://www.semrush.com/blog/answer-engine-optimization/",
           "date": "Thu, 17 Dec 2026 09:59:00 +0000",
@@ -172,14 +172,14 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "2026年の最も役立つヒントとプロンプト70選",
+          "title": "2026年版、最も役立つ70のヒントとプロンプト",
           "titleOrig": "70 of our most helpful tips and prompts of 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
           "date": "Mon, 21 Dec 2026 16:00:00 +0000",
           "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
         },
         {
-          "title": "Googleの2026年振り返り：エージェント時代の研究における画期的な進展",
+          "title": "Googleの2026年を振り返る：エージェント時代の研究における画期的な進展",
           "titleOrig": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
           "date": "Fri, 18 Dec 2026 16:00:00 +0000",
@@ -200,7 +200,7 @@
           "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
         },
         {
-          "title": "2026年にアーティストがクリエイティブツールについて教えてくれたこと",
+          "title": "2026年にアーティストが私たちに教えてくれたクリエイティブツールについて",
           "titleOrig": "What artists taught us about creative tools in 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
           "date": "Thu, 17 Dec 2026 14:00:00 +0000",
@@ -373,14 +373,14 @@
           "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The Git"
         },
         {
-          "title": "Code ScanningにカスタムCodeQLクエリを追加する",
+          "title": "コードスキャンにカスタムCodeQLクエリを追加する",
           "titleOrig": "Adding custom CodeQL queries to Code Scanning",
           "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
           "date": "Fri, 18 Dec 2026 16:00:00 +0000",
           "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog."
         },
         {
-          "title": "GitHub Copilot Fusionがモデルを選択する方法と、GitHub Copilot Dayで寄せられたその他の質問",
+          "title": "GitHub Copilot Fusionがモデルを選択する方法と、GitHub Copilot Dayにおけるその他の質問",
           "titleOrig": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
           "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
           "date": "Thu, 17 Dec 2026 23:34:10 +0000",
