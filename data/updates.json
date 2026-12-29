@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T05:07:43.491Z",
+  "fetchedAt": "2026-12-29T06:14:38.324Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -60,39 +60,39 @@
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
         {
-          "title": "汚染されたSERPとGoogleのサインインウォール：SemrushにおけるGoogleランキングデータの最新情報",
+          "title": "デジタルPRでブランドをLLMトレーニングデータに組み込む方法",
+          "titleOrig": "How to get your brand into LLM training data with digital PR",
+          "link": "https://www.semrush.com/blog/get-your-brand-into-llm-training-data/",
+          "date": "Mon, 28 Dec 2026 12:43:00 +0000",
+          "summary": "Learn how to get your brand into LLM training data with digital PR, including robots.txt data from 22 publications and ChatGPT and Claude tests."
+        },
+        {
+          "title": "Geminiで引用されるための方法：実践的な5つのステップ",
+          "titleOrig": "How to get cited in Gemini: 5 actionable steps",
+          "link": "https://www.semrush.com/blog/how-to-get-cited-in-gemini/",
+          "date": "Mon, 28 Dec 2026 12:34:00 +0000",
+          "summary": "Get cited in Gemini by making your site accessible to Google and publishing original content for relevant prompts. Follow these steps."
+        },
+        {
+          "title": "ホリデーシーズンのeコマース向けAI検索SEO：AIのギフトリストに載るには",
+          "titleOrig": "Holiday ecommerce SEO for AI search: Get on AI's gift list",
+          "link": "https://www.semrush.com/blog/holiday-ecommerce-seo-for-ai-search/",
+          "date": "Mon, 28 Dec 2026 12:22:00 +0000",
+          "summary": "Learn holiday ecommerce SEO for AI search in six steps, with data from 10,514 AI answers on which stores ChatGPT, Gemini, and Google recommend."
+        },
+        {
+          "title": "2027年の最高の生成エンジン最適化（GEO）ツール11選",
+          "titleOrig": "The 11 best generative engine optimization (GEO) tools of 2027",
+          "link": "https://www.semrush.com/blog/best-generative-engine-optimization-tools/",
+          "date": "Mon, 28 Dec 2026 12:04:00 +0000",
+          "summary": "Compare the 11 best generative engine optimization (GEO) tools on platform coverage, features, and pricing to find the right one for your team."
+        },
+        {
+          "title": "改ざんされたSERPとGoogleのサインイン画面：SemrushにおけるGoogleランキングデータの最新情報",
           "titleOrig": "Poisoned SERPs and Google's sign-in wall: An update on Google ranking data in Semrush",
           "link": "https://www.semrush.com/blog/poisoned-serps/",
           "date": "Wed, 23 Dec 2026 11:10:00 +0000",
           "summary": "Learn how Semrush is addressing “poisoned” Google Search results, validating ranking data, and investing in visibility for users."
-        },
-        {
-          "title": "Semrushで市場におけるAIが最も多く引用するソースを見つけましょう[新機能]",
-          "titleOrig": "Find the top AI-cited sources in your market with Semrush [New feature]",
-          "link": "https://www.semrush.com/blog/find-top-ai-cited-sources-in-your-market-sources-overview/",
-          "date": "Mon, 21 Dec 2026 13:28:00 +0000",
-          "summary": "Semrush Sources Overview shows the domains and pages LLMs cite in recommendations related to your business. Benchmark your citations against competitors and get a top sources list."
-        },
-        {
-          "title": "AIブランド認知度レポートを作成する [+テンプレート]",
-          "titleOrig": "Create an AI Brand Visibility Report [+ Template]",
-          "link": "https://www.semrush.com/blog/create-ai-seo-search-marketing-report/",
-          "date": "Thu, 17 Dec 2026 10:24:00 +0000",
-          "summary": "Pair AI share of voice, citations, and sentiment with GA4 conversions in one report leadership can act on. Free template and Semrush steps included."
-        },
-        {
-          "title": "アンサーエンジン最適化とは何か（およびその方法）",
-          "titleOrig": "What is answer engine optimization (and how to do it)",
-          "link": "https://www.semrush.com/blog/answer-engine-optimization/",
-          "date": "Thu, 17 Dec 2026 09:59:00 +0000",
-          "summary": "Answer engine optimization helps ChatGPT and AI Mode cite your brand. See the steps and how to track it."
-        },
-        {
-          "title": "LLM最適化（LLMO）：AIにブランドについて話してもらう",
-          "titleOrig": "LLM optimization (LLMO): Get AI to talk about your brand",
-          "link": "https://www.semrush.com/blog/llm-optimization/",
-          "date": "Thu, 17 Dec 2026 09:44:00 +0000",
-          "summary": "Learn how LLM optimization (LLMO) can help you get more visibility in ChatGPT, Google AI Mode, and more."
         }
       ],
       "error": null
@@ -172,21 +172,28 @@
       "feedUrl": "https://blog.google/technology/ai/rss/",
       "items": [
         {
-          "title": "2026年版、最も役立つ70のヒントとプロンプト",
+          "title": "2027年の目標を達成するための6つの方法（検索編）",
+          "titleOrig": "6 ways to stick to your 2027 resolutions with Search",
+          "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+          "date": "Mon, 28 Dec 2026 16:00:00 +0000",
+          "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
+        },
+        {
+          "title": "2026年の最も役立つヒントとプロンプト70選",
           "titleOrig": "70 of our most helpful tips and prompts of 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
           "date": "Mon, 21 Dec 2026 16:00:00 +0000",
           "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
         },
         {
-          "title": "Googleの2026年を振り返る：エージェント時代の研究における画期的な進展",
+          "title": "Googleの2026年振り返り：エージェント時代の研究における画期的な進展",
           "titleOrig": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
           "date": "Fri, 18 Dec 2026 16:00:00 +0000",
           "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
         },
         {
-          "title": "バイオメディシン向けEmbeddingGemmaのご紹介",
+          "title": "バイオメディカル分野向けEmbeddingGemmaのご紹介",
           "titleOrig": "Introducing EmbeddingGemma for Biomedicine",
           "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
           "date": "Thu, 17 Dec 2026 17:00:00 +0000",
@@ -198,13 +205,6 @@
           "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
           "date": "Thu, 17 Dec 2026 17:00:00 +0000",
           "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
-        },
-        {
-          "title": "2026年にアーティストが私たちに教えてくれたクリエイティブツールについて",
-          "titleOrig": "What artists taught us about creative tools in 2026",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-          "date": "Thu, 17 Dec 2026 14:00:00 +0000",
-          "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
         }
       ],
       "error": null
@@ -262,7 +262,7 @@
       "feedUrl": "https://wordpress.org/news/feed/",
       "items": [
         {
-          "title": "WordPressブラウザー拡張機能がFirefoxで利用可能になりました",
+          "title": "WordPressブラウザ拡張機能がFirefoxで利用可能になりました",
           "titleOrig": "WordPress Browser Extension Now Available for Firefox",
           "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox/",
           "date": "Thu, 17 Dec 2026 17:11:19 +0000",
@@ -328,7 +328,7 @@
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.2. This update makes Quick Capture on iOS faster to open and save, and brings native alerts and sheets, a cleaner Android title sty"
         },
         {
-          "title": "Obsidian 1.16.2 デスクトップ（早期アクセス）",
+          "title": "Obsidian 1.16.2デスクトップ（早期アクセス）",
           "titleOrig": "Obsidian 1.16.2 Desktop (Early access)",
           "link": "https://obsidian.md/changelog/2026-12-21-desktop-v1.16.2/",
           "date": "2026-12-21T00:00:00.000Z",
@@ -351,6 +351,13 @@
       "sourceType": "tool",
       "feedUrl": "https://github.blog/feed/",
       "items": [
+        {
+          "title": "GitHubのDNSを再設計：よりシンプルで耐障害性の高いスタックの構築",
+          "titleOrig": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+          "date": "Mon, 28 Dec 2026 16:00:00 +0000",
+          "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…"
+        },
         {
           "title": "データ分析エージェントがリクエストの合間に学習できるとしたらどうでしょうか？",
           "titleOrig": "What if your data analytics agent can learn in between requests?",
@@ -378,13 +385,6 @@
           "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
           "date": "Fri, 18 Dec 2026 16:00:00 +0000",
           "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog."
-        },
-        {
-          "title": "GitHub Copilot Fusionがモデルを選択する方法と、GitHub Copilot Dayにおけるその他の質問",
-          "titleOrig": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-          "date": "Thu, 17 Dec 2026 23:34:10 +0000",
-          "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub"
         }
       ],
       "error": null
