@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T05:20:15.777Z",
+  "fetchedAt": "2026-12-31T05:22:51.060Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -193,7 +193,7 @@
           "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
         },
         {
-          "title": "2026年版、最も役立つ70のヒントとプロンプト",
+          "title": "2026年の最も役立つヒントとプロンプト70選",
           "titleOrig": "70 of our most helpful tips and prompts of 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
           "date": "Mon, 21 Dec 2026 16:00:00 +0000",
@@ -262,7 +262,7 @@
       "feedUrl": "https://wordpress.org/news/feed/",
       "items": [
         {
-          "title": "WordPressブラウザー拡張機能がFirefoxで利用可能になりました",
+          "title": "WordPressブラウザ拡張機能がFirefoxで利用可能になりました",
           "titleOrig": "WordPress Browser Extension Now Available for Firefox",
           "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox/",
           "date": "Thu, 17 Dec 2026 17:11:19 +0000",
@@ -276,7 +276,7 @@
           "summary": "The new WordPress Ski Club collection is available at WordPress Mercantile. Enjoy free shipping on orders over $50 USD through Sunday, December 20, 2026, wherever we ship. It’s been a year of building"
         },
         {
-          "title": "WordCamp India 2027がアフマダーバードで開催されます",
+          "title": "WordCamp India 2027がアーメダバードで開催されます",
           "titleOrig": "WordCamp India 2027 is Coming to Ahmedabad",
           "link": "https://wordpress.org/news/2026/12/wc-india-coming-to-ahmedabad/",
           "date": "Tue, 15 Dec 2026 16:56:21 +0000",
@@ -352,6 +352,13 @@
       "feedUrl": "https://github.blog/feed/",
       "items": [
         {
+          "title": "コーディングエージェント、オートメーション、Gitの内部構造：2026年の人気ブログ記事",
+          "titleOrig": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+          "date": "Wed, 30 Dec 2026 16:00:00 +0000",
+          "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared firs"
+        },
+        {
           "title": "Niels Provos氏が語るbcrypt、ハニーポット、AIエージェント、そして問題が発生する状況を想像すること",
           "titleOrig": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
           "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
@@ -378,13 +385,6 @@
           "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
           "date": "Mon, 21 Dec 2026 17:30:16 +0000",
           "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.9"
-        },
-        {
-          "title": "これらは、GitHubの従業員が毎日使用しているCopilotのスキルです。",
-          "titleOrig": "These are the Copilot skills GitHub employees use every day",
-          "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-          "date": "Mon, 21 Dec 2026 16:00:00 +0000",
-          "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The Git"
         }
       ],
       "error": null
