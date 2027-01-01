@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T05:22:51.060Z",
+  "fetchedAt": "2027-01-01T05:44:29.192Z",
   "tools": [
     {
       "tool": "ミエルカ（YouTube）",
@@ -60,7 +60,7 @@
       "feedUrl": "https://www.semrush.com/blog/feed/",
       "items": [
         {
-          "title": "バイブスコードされたウェブサイト向けのSEO：9つのヒントとベストプラクティス",
+          "title": "バイブスコードされたウェブサイトのSEO：9つのヒントとベストプラクティス",
           "titleOrig": "SEO for vibe-coded websites: 9 tips & best practices",
           "link": "https://www.semrush.com/blog/seo-for-vibe-coded-websites/",
           "date": "Tue, 29 Dec 2026 19:14:00 +0000",
@@ -81,7 +81,7 @@
           "summary": "Learn how to get your brand into LLM training data with digital PR, including robots.txt data from 22 publications and ChatGPT and Claude tests."
         },
         {
-          "title": "Geminiで引用されるための方法：実践的な5つのステップ",
+          "title": "Geminiで引用される方法：5つの実践的なステップ",
           "titleOrig": "How to get cited in Gemini: 5 actionable steps",
           "link": "https://www.semrush.com/blog/how-to-get-cited-in-gemini/",
           "date": "Mon, 28 Dec 2026 12:34:00 +0000",
@@ -186,21 +186,21 @@
           "summary": "Here are Google’s latest AI updates from December 2026"
         },
         {
-          "title": "2027年の目標を達成するための6つの方法（検索編）",
+          "title": "2027年の目標を達成するための6つの方法（検索機能編）",
           "titleOrig": "6 ways to stick to your 2027 resolutions with Search",
           "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
           "date": "Mon, 28 Dec 2026 16:00:00 +0000",
           "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
         },
         {
-          "title": "2026年の最も役立つヒントとプロンプト70選",
+          "title": "2026年版、最も役立つ70のヒントとプロンプト",
           "titleOrig": "70 of our most helpful tips and prompts of 2026",
           "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
           "date": "Mon, 21 Dec 2026 16:00:00 +0000",
           "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
         },
         {
-          "title": "Googleの2026年振り返り：エージェント時代の研究における画期的な進展",
+          "title": "Googleの2026年振り返り：エージェント時代の研究における画期的な進歩",
           "titleOrig": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
           "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
           "date": "Fri, 18 Dec 2026 16:00:00 +0000",
@@ -262,7 +262,7 @@
       "feedUrl": "https://wordpress.org/news/feed/",
       "items": [
         {
-          "title": "WordPressブラウザ拡張機能がFirefoxで利用可能になりました",
+          "title": "WordPressブラウザー拡張機能がFirefoxで利用可能になりました",
           "titleOrig": "WordPress Browser Extension Now Available for Firefox",
           "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox/",
           "date": "Thu, 17 Dec 2026 17:11:19 +0000",
@@ -276,7 +276,7 @@
           "summary": "The new WordPress Ski Club collection is available at WordPress Mercantile. Enjoy free shipping on orders over $50 USD through Sunday, December 20, 2026, wherever we ship. It’s been a year of building"
         },
         {
-          "title": "WordCamp India 2027がアーメダバードで開催されます",
+          "title": "WordCamp India 2027がアフマダーバードで開催されます",
           "titleOrig": "WordCamp India 2027 is Coming to Ahmedabad",
           "link": "https://wordpress.org/news/2026/12/wc-india-coming-to-ahmedabad/",
           "date": "Tue, 15 Dec 2026 16:56:21 +0000",
@@ -307,6 +307,20 @@
       "feedUrl": "https://obsidian.md/changelog.xml",
       "items": [
         {
+          "title": "Obsidian 1.16.3モバイル（早期アクセス）",
+          "titleOrig": "Obsidian 1.16.3 Mobile (Early access)",
+          "link": "https://obsidian.md/changelog/2026-12-31-mobile-v1.16.3/",
+          "date": "2026-12-31T00:00:00.000Z",
+          "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.3. This update polishes Native interface and offers additional configuration for the editing toolbar. Obsidian also opens more cons"
+        },
+        {
+          "title": "Obsidian 1.16.3 デスクトップ（早期アクセス）",
+          "titleOrig": "Obsidian 1.16.3 Desktop (Early access)",
+          "link": "https://obsidian.md/changelog/2026-12-31-desktop-v1.16.3/",
+          "date": "2026-12-31T00:00:00.000Z",
+          "summary": "This update focuses on fixing bugs introduced in 1.16. Editing in Live Preview is more reliable, and notes with collapsed lists and headings open properly again. Plugins also finish loading sooner aft"
+        },
+        {
           "title": "Obsidian 1.16モバイル（公開）",
           "titleOrig": "Obsidian 1.16 Mobile (Public)",
           "link": "https://obsidian.md/changelog/2026-12-22-mobile-v1.16.2/",
@@ -326,20 +340,6 @@
           "link": "https://obsidian.md/changelog/2026-12-21-mobile-v1.16.2/",
           "date": "2026-12-21T00:00:00.000Z",
           "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.2. This update makes Quick Capture on iOS faster to open and save, and brings native alerts and sheets, a cleaner Android title sty"
-        },
-        {
-          "title": "Obsidian 1.16.2 デスクトップ（早期アクセス）",
-          "titleOrig": "Obsidian 1.16.2 Desktop (Early access)",
-          "link": "https://obsidian.md/changelog/2026-12-21-desktop-v1.16.2/",
-          "date": "2026-12-21T00:00:00.000Z",
-          "summary": "This update lets you pin commands and jump to their hotkeys directly from the Command palette, makes formatting with nothing selected work more smoothly in the editor, and makes large Markdown tables "
-        },
-        {
-          "title": "Obsidian 1.16.1モバイル（早期アクセス）",
-          "titleOrig": "Obsidian 1.16.1 Mobile (Early access)",
-          "link": "https://obsidian.md/changelog/2026-12-09-mobile-v1.16.1/",
-          "date": "2026-12-09T00:00:00.000Z",
-          "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.1. This update improves the new native interface with revamped tab switching and customization options for the navigation bar and e"
         }
       ],
       "error": null
@@ -352,14 +352,14 @@
       "feedUrl": "https://github.blog/feed/",
       "items": [
         {
-          "title": "コーディングエージェント、オートメーション、Gitの内部構造：2026年の人気ブログ記事",
+          "title": "コーディングエージェント、オートメーション、そしてGitの内部構造：2026年の人気ブログ記事",
           "titleOrig": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
           "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
           "date": "Wed, 30 Dec 2026 16:00:00 +0000",
           "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared firs"
         },
         {
-          "title": "Niels Provos氏が語るbcrypt、ハニーポット、AIエージェント、そして問題が発生する状況を想像すること",
+          "title": "Niels Provos氏が語るbcrypt、ハニーポット、AIエージェント、そして問題発生のシナリオ",
           "titleOrig": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
           "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
           "date": "Tue, 29 Dec 2026 16:00:00 +0000",
